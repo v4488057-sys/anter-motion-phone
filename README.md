@@ -1,32 +1,23 @@
 ﻿# AnterMotion Phone
 
-Мобильный видеоредактор и редактор анимации для Android: слои на таймлайне, ключевые кадры с кривыми, эффекты, текст, работа с видео и аудио, экспорт в MP4/MOV/MKV/WebM/GIF и другое.
+Android video editor & motion graphics tool: layers on a timeline, keyframes with easing curves, effects, text, audio, export to MP4/MOV/MKV/WebM/GIF.
 
-- **Пакет:** `app.anter.motion`
-- **Версия:** 0.3.1 (`versionCode` 82)
-- **Требования:** Android 13 или новее, 64-битный ARM (arm64-v8a), Vulkan 1.1 или OpenGL ES 3.0
-- **Цвет акцента:** фиолетовый `#8B5CF6`
-- **Языки интерфейса:** русский и ещё 25 языков
+A personal fork of AbsentMotion with a new name, violet accent, own signing key and release pipeline. No ads, no accounts, no subscriptions.
 
-## Скачать
+## Get it
 
-Готовые APK лежат в разделе [Releases](../../releases). Текущая сборка — release-вариант с оптимизацией (R8 + оптимизированный нативный код), подписана собственным ключом проекта. Приложение проверяет обновления через релизы этого репозитория.
+Grab the latest APK from [Releases](../../releases). It's signed with the project's release key, so in-app updates work out of the box.
 
-## Сборка
+- Package: `app.anter.motion`
+- Android 13+ (minSdk 33), arm64-v8a
+- Needs Vulkan 1.1 or OpenGL ES 3.0
 
-APK собирается в GitHub Actions (`.github/workflows/anter-debug.yml`): Linux-раннер ставит Android SDK/NDK, собирает Skia и нативный движок, затем `:app:assembleFossRelease` и выкладывает APK в Releases. Локальная сборка на Windows не поддерживается.
+## Build
 
-## Что изменено относительно исходного проекта
+No local Android toolchain needed — CI does everything. Push to `phone` or run the `anter-release` workflow manually: it builds Skia + the native engine, runs `:app:assembleFossRelease`, signs the APK and uploads it to Releases.
 
-- новое имя, пакет, иконка, фиолетовая тема и свои скриншоты/спрайты (старые промо-материалы убраны);
-- строки интерфейса и встроенная справка переименованы, старые скриншоты справки удалены;
-- собственный ключ подписи и автообновление через релизы этого репозитория;
-- отключены ссылки и отчёты, ведущие в сервисы исходного проекта.
+## Credits & license
 
-## Лицензия и благодарности
+Apache License 2.0 — see `LICENSE` and `NOTICE`.
 
-Проект распространяется под лицензией **Apache License 2.0** (см. `LICENSE`).
-
-Это изменённая версия, основанная на **[AbsentMotion](https://github.com/Comett1225/AbsentMotion)** by the AbsentMotion authors, лицензия Apache 2.0. Исходное уведомление об авторстве сохранено в `NOTICE`, уведомления сторонних компонентов — в `THIRD_PARTY_NOTICES.md` и в разделе «О приложении → Лицензии».
-
-AnterMotion — независимый проект: он не связан с авторами AbsentMotion, Alight Creative, Alight Motion, ByteDance или CapCut и не одобрен ими. Названия других продуктов принадлежат их владельцам.
+Forked from [AbsentMotion](https://github.com/Comett1225/AbsentMotion) (Apache-2.0) by the AbsentMotion authors. Modified version, not affiliated with or endorsed by them. Third-party licenses live in `THIRD_PARTY_NOTICES.md` and in the app under About → Licenses.
