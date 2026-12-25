@@ -20,8 +20,8 @@ OUT = ROOT / "build/site"
 HELP = ASSETS / "help"
 HELP_DATA = SITE / "data/help-translations"
 EFFECT_NAMES = EFFECTS / "i18n"
-LANGUAGES_KT = ROOT / "android/src/main/kotlin/app/absentmotion/i18n/AppLanguage.kt"
-SHORTCUTS_KT = ROOT / "shared/kotlin/app/absentmotion/desk/DeskShortcuts.kt"
+LANGUAGES_KT = ROOT / "android/src/main/kotlin/app/anter/motion/i18n/AppLanguage.kt"
+SHORTCUTS_KT = ROOT / "shared/kotlin/app/anter/motion/desk/DeskShortcuts.kt"
 STRINGS_XML = ROOT / "shared/res/values/strings.xml"
 MAC_MODS = [("ctrl", "\u2303", "Control"), ("alt", "\u2325", "Option"), ("shift", "\u21e7", "Shift"), ("cmd", "\u2318", "Command")]
 PC_MODS = [("cmd", "Ctrl"), ("ctrl", "Ctrl"), ("alt", "Alt"), ("shift", "Shift")]
@@ -38,8 +38,8 @@ KEY_ALIASES = {"DirectionLeft": "Left", "DirectionRight": "Right", "DirectionUp"
 MOUSE = {"Click": "click", "Scroll": "scroll", "Drag": "drag"}
 STRING_FOLDERS = {"id": "in"}
 RTL = {"ar", "fa", "ur"}
-REPO = "https://github.com/Comett1225/AbsentMotion"
-SITE_URL = "https://absentmotion.com/"
+REPO = "https://github.com/v4488057-sys/anter-motion-phone"
+SITE_URL = "https://https://github.com/v4488057-sys/anter-motion-phone/"
 LINUX_ARM64_VERSION = "5.4.1"
 OWNER = REPO.split("/")[3].lower()
 SHORT = {
@@ -548,7 +548,7 @@ class Site:
         site = self.target == "site"
         if site:
             top = (
-                '<header class="top"><a class="brand" href="%sindex.html"><img src="%sassets/logo.png" width="32" height="32" alt="">AbsentMotion</a>'
+                '<header class="top"><a class="brand" href="%sindex.html"><img src="%sassets/logo.png" width="32" height="32" alt="">AnterMotion</a>'
                 '<nav class="main" aria-label="Main"><a href="%sindex.html"%s>Download</a><a href="%sguide.html"%s>Guide</a>'
                 '<a href="%seffects/index.html"%s>Effects</a>'
                 '<a href="%sroadmap.html"%s>Roadmap</a><a href="%s" rel="noopener">Source</a></nav></header>'
@@ -563,7 +563,7 @@ class Site:
         if sidebar and site:
             side = '<input type="checkbox" id="menu" class="menu-box" aria-label="Show the page list"><label for="menu" class="menu-btn">Pages</label><nav class="side" aria-label="Pages">%s</nav>' % self.sidebar(current, depth)
         foot = (
-            '<footer><p>AbsentMotion is free and open source under the Apache License 2.0. <a href="%s" rel="noopener">Source code</a> &middot; '
+            '<footer><p>AnterMotion is free and open source under the Apache License 2.0. <a href="%s" rel="noopener">Source code</a> &middot; '
             '<a href="%s" rel="noopener">Privacy</a> &middot; <a href="%scode-signing.html">Code signing policy</a> &middot; <a href="%s" rel="noopener">Report a problem</a> &middot; '
             '<a href="%s" rel="noopener">Bug report form</a> &middot; <a href="%s" rel="noopener">Feature request form</a></p>'
             '<p class="legal">Android, Chrome, ChromeOS, and Chromebook are trademarks of Google LLC; the Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">Creative Commons 3.0 Attribution License</a>. Apple, the Apple logo, Mac, macOS, iPhone, iPad, and iPadOS are trademarks of Apple Inc., registered in the U.S. and other countries. IOS is a trademark or registered trademark of Cisco in the U.S. and other countries and is used under license. Windows and the Windows logo are trademarks of Microsoft Corporation in the United States and/or other countries. Linux is the registered trademark of Linus Torvalds in the U.S. and other countries; the Linux penguin (Tux) is by Larry Ewing using GIMP. Discord and the Discord logo are trademarks of Discord Inc. All other trademarks and logos belong to their respective owners and are shown only to identify supported platforms and links.</p></footer>'
@@ -576,10 +576,10 @@ class Site:
             url = page_url(path)
             meta = (
                 '<link rel="icon" href="%sfavicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="192x192" href="%sassets/icon-192.png"><link rel="apple-touch-icon" href="%sapple-touch-icon.png">'
-                '<link rel="canonical" href="%s"><meta property="og:type" content="website"><meta property="og:site_name" content="AbsentMotion">'
+                '<link rel="canonical" href="%s"><meta property="og:type" content="website"><meta property="og:site_name" content="AnterMotion">'
                 '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">'
                 '<meta property="og:image" content="%sassets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-                '<meta property="og:image:alt" content="AbsentMotion"><meta name="twitter:card" content="summary_large_image">'
+                '<meta property="og:image:alt" content="AnterMotion"><meta name="twitter:card" content="summary_large_image">'
                 '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c1e24" media="(prefers-color-scheme: dark)">'
             ) % (base, base, base, url, escape(title), escape(description), url, SITE_URL)
             if kind == "download":
@@ -593,9 +593,9 @@ class Site:
         ) % (html, escape(title), escape(description), meta, style, script, "site" if site else "app", kind, '<a class="skip" href="#main">Skip to the content</a>' if site else "", top, side, body, foot)
 
     def app_data(self, description):
-        site = {"@context": "https://schema.org", "@type": "WebSite", "name": "AbsentMotion", "alternateName": ["Absent Motion"], "url": SITE_URL}
+        site = {"@context": "https://schema.org", "@type": "WebSite", "name": "AnterMotion", "alternateName": ["Absent Motion"], "url": SITE_URL}
         data = {"@context": "https://schema.org", "@graph": [
-            {"@type": "SoftwareApplication", "name": "AbsentMotion", "url": SITE_URL, "description": description,
+            {"@type": "SoftwareApplication", "name": "AnterMotion", "url": SITE_URL, "description": description,
              "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Video editor",
              "operatingSystem": "Android 8 or newer, macOS 11 or newer, Windows 10 and 11, Linux",
              "softwareVersion": self.version, "downloadUrl": REPO + "/releases/latest", "image": SITE_URL + "assets/og.png",
@@ -652,8 +652,8 @@ class Site:
         else:
             parts.append(body)
         parts.append(self.pager(page.slug, depth))
-        title = "AbsentMotion: free video editor for Android, Mac, Windows and Linux" if page.kind == "download" else page.title + " | AbsentMotion"
-        description = page.summary or "AbsentMotion is a free and open source video editor for Android, Mac, Windows and Linux."
+        title = "AnterMotion: free video editor for Android, Mac, Windows and Linux" if page.kind == "download" else page.title + " | AnterMotion"
+        description = page.summary or "AnterMotion is a free and open source video editor for Android, Mac, Windows and Linux."
         self.add(path, self.shell(path, title, re.sub(r"[`*]|\]\([^)]*\)|\[", "", description), "".join(parts), page.slug, page.kind, page.kind not in ("download",)))
 
     def toc(self, depth):
@@ -672,17 +672,17 @@ class Site:
 
     def download_links(self):
         v = self.version
-        base = "%s/releases/download/v%s/AbsentMotion-%s-" % (REPO, v, v)
+        base = "%s/releases/download/v%s/AnterMotion-%s-" % (REPO, v, v)
         return {"foss": base + "foss.apk", "compatible": base + "compatible.apk", "compatible32": base + "compatible-32bit.apk",
                 "foss_x86": base + "foss-x86_64.apk", "compatible_x86": base + "compatible-x86_64.apk", "sums": "%s/releases/download/v%s/SHA256SUMS.txt" % (REPO, v),
                 "mac_arm64": base + "macos-arm64.dmg", "mac_x64": base + "macos-x64.dmg", "windows": base + "windows-x64-setup.exe", "ios": base + "ios.ipa",
-                **{"linux_%s_%s" % (chip, kind): "%s/releases/download/v%s/AbsentMotion-%s-linux-%s.%s" % (REPO, cv, cv, chip, ext)
+                **{"linux_%s_%s" % (chip, kind): "%s/releases/download/v%s/AnterMotion-%s-linux-%s.%s" % (REPO, cv, cv, chip, ext)
                    for chip, cv in (("x86_64", v), ("arm64", LINUX_ARM64_VERSION or v)) for kind, ext in (("deb", "deb"), ("appimage", "AppImage"), ("tar", "tar.gz"))}}
 
     def download_top(self, page, depth):
         return (
             '<section class="hero"><img class="hero-logo" src="assets/logo.png" width="96" height="96" alt="">'
-            '<h1>AbsentMotion</h1><p class="lead">%s</p>'
+            '<h1>AnterMotion</h1><p class="lead">%s</p>'
             '<p class="hero-actions"><a class="btn discord" href="%s"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M 20.317 4.3698 a 19.7913 19.7913 0 0 0 -4.8851 -1.5152 .0741 .0741 0 0 0 -.0785 .0371 c -.211 .3753 -.4447 .8648 -.6083 1.2495 -1.8447 -.2762 -3.68 -.2762 -5.4868 0 -.1636 -.3933 -.4058 -.8742 -.6177 -1.2495 a .077 .077 0 0 0 -.0785 -.037 19.7363 19.7363 0 0 0 -4.8852 1.515 .0699 .0699 0 0 0 -.0321 .0277 C .5334 9.0458 -.319 13.5799 .0992 18.0578 a .0824 .0824 0 0 0 .0312 .0561 c 2.0528 1.5076 4.0413 2.4228 5.9929 3.0294 a .0777 .0777 0 0 0 .0842 -.0276 c .4616 -.6304 .8731 -1.2952 1.226 -1.9942 a .076 .076 0 0 0 -.0416 -.1057 c -.6528 -.2476 -1.2743 -.5495 -1.8722 -.8923 a .077 .077 0 0 1 -.0076 -.1277 c .1258 -.0943 .2517 -.1923 .3718 -.2914 a .0743 .0743 0 0 1 .0776 -.0105 c 3.9278 1.7933 8.18 1.7933 12.0614 0 a .0739 .0739 0 0 1 .0785 .0095 c .1202 .099 .246 .1981 .3728 .2924 a .077 .077 0 0 1 -.0066 .1276 12.2986 12.2986 0 0 1 -1.873 .8914 .0766 .0766 0 0 0 -.0407 .1067 c .3604 .698 .7719 1.3628 1.225 1.9932 a .076 .076 0 0 0 .0842 .0286 c 1.961 -.6067 3.9495 -1.5219 6.0023 -3.0294 a .077 .077 0 0 0 .0313 -.0552 c .5004 -5.177 -.8382 -9.6739 -3.5485 -13.6604 a .061 .061 0 0 0 -.0312 -.0286z M 8.02 15.3312 c -1.1825 0 -2.1569 -1.0857 -2.1569 -2.419 0 -1.3332 .9555 -2.4189 2.157 -2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332 -.9555 2.4189 -2.1569 2.4189z m 7.9748 0 c -1.1825 0 -2.1569 -1.0857 -2.1569 -2.419 0 -1.3332 .9554 -2.4189 2.1569 -2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332 -.946 2.4189 -2.1568 2.4189Z"/></svg>Join Discord</a></p></section>'
             '<section id="rec" class="rec" aria-live="polite" data-version="%s"><p class="rec-wait">Looking at your phone&hellip;</p>'
             '<noscript><p><strong>Choose the file that matches your Android version.</strong> Android 13 or newer: the first one. Android 8 to 12: the Compatible one. '
@@ -694,8 +694,8 @@ class Site:
         v = self.version
         items = (
             '<li><a id="dl-foss" class="btn" href="%s">Latest</a><div><strong>Android 13 or newer. Recommended.</strong> Every feature. '
-            'Background removal uses its own offline model; this file contains no Google libraries. <code>AbsentMotion-%s-foss.apk</code></div></li>'
-            '%s<li><a id="dl-ios" class="btn alt" href="%s">iPhone and iPad</a><div><strong>iOS and iPadOS 17 or newer.</strong> The same app, to sideload. <code>AbsentMotion-%s-ios.ipa</code></div></li>'
+            'Background removal uses its own offline model; this file contains no Google libraries. <code>AnterMotion-%s-foss.apk</code></div></li>'
+            '%s<li><a id="dl-ios" class="btn alt" href="%s">iPhone and iPad</a><div><strong>iOS and iPadOS 17 or newer.</strong> The same app, to sideload. <code>AnterMotion-%s-ios.ipa</code></div></li>'
         ) % (links["foss"], v, self.compatible_item() + self.computer_items(), links["ios"], v)
         items = re.sub(r'<li>(?=<(?:a|span) id="([\w-]+)")', lambda m: '<li><svg class="os" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">%s</svg>' % DEVICE_ICONS[DOWNLOAD_ICONS[m.group(1)]], items)
         return (
@@ -709,12 +709,12 @@ class Site:
             return ""
         l, v = self.download_links(), self.version
         linux = "".join('<li><a id="dl-linux-%s-appimage" class="btn alt" href="%s">Linux %s</a><div><strong>Linux on %s</strong>, glibc 2.35 or newer (Ubuntu 22.04, Debian 12 and later). '
-                        'AppImage, also as <a id="dl-linux-%s-deb" href="%s">.deb</a> and <a id="dl-linux-%s-tar" href="%s">.tar.gz</a>. <code>AbsentMotion-%s-linux-%s.AppImage</code></div></li>'
+                        'AppImage, also as <a id="dl-linux-%s-deb" href="%s">.deb</a> and <a id="dl-linux-%s-tar" href="%s">.tar.gz</a>. <code>AnterMotion-%s-linux-%s.AppImage</code></div></li>'
                         % (chip, l["linux_%s_appimage" % chip], chip, label, chip, l["linux_%s_deb" % chip], chip, l["linux_%s_tar" % chip], cv, chip)
                         for chip, label, cv in (("x86_64", "Intel or AMD computers (x86_64)", v), ("arm64", "ARM computers (arm64)", LINUX_ARM64_VERSION or v)))
-        return ('<li><a id="dl-mac-arm64" class="btn alt" href="%s">Mac, Apple silicon</a><div><strong>Macs with Apple silicon</strong> (M1 or newer), macOS 11 or newer. <code>AbsentMotion-%s-macos-arm64.dmg</code></div></li>'
-                '<li><a id="dl-mac-x64" class="btn alt" href="%s">Mac, Intel</a><div><strong>Macs with an Intel chip</strong>, macOS 11 or newer. <code>AbsentMotion-%s-macos-x64.dmg</code></div></li>'
-                '<li><a id="dl-windows" class="btn alt" href="%s">Windows</a><div><strong>64-bit Windows 10 and 11.</strong> Installer for your user. <code>AbsentMotion-%s-windows-x64-setup.exe</code></div></li>'
+        return ('<li><a id="dl-mac-arm64" class="btn alt" href="%s">Mac, Apple silicon</a><div><strong>Macs with Apple silicon</strong> (M1 or newer), macOS 11 or newer. <code>AnterMotion-%s-macos-arm64.dmg</code></div></li>'
+                '<li><a id="dl-mac-x64" class="btn alt" href="%s">Mac, Intel</a><div><strong>Macs with an Intel chip</strong>, macOS 11 or newer. <code>AnterMotion-%s-macos-x64.dmg</code></div></li>'
+                '<li><a id="dl-windows" class="btn alt" href="%s">Windows</a><div><strong>64-bit Windows 10 and 11.</strong> Installer for your user. <code>AnterMotion-%s-windows-x64-setup.exe</code></div></li>'
                 % (l["mac_arm64"], v, l["mac_x64"], v, l["windows"], v)) + linux
 
     def compatible_item(self):
@@ -724,20 +724,20 @@ class Site:
             return ('<li><span id="dl-compatible" class="btn alt" aria-disabled="true">Compatible</span><div><strong>Android 8 to 12.</strong> '
                     'Coming with the next update. <a href="compatible.html">What it is</a>.</div></li>')
         item = ('<li><a id="dl-compatible" class="btn alt" href="%s">Compatible</a><div><strong>Android 8 to 12.</strong> Some features are left out: '
-                '<a href="compatible.html">see the list</a>. <code>AbsentMotion-%s-compatible.apk</code></div></li>') % (self.download_links()["compatible"], v)
+                '<a href="compatible.html">see the list</a>. <code>AnterMotion-%s-compatible.apk</code></div></li>') % (self.download_links()["compatible"], v)
         if released < (4, 3, 0):
             return item + ('<li><span id="dl-compatible32" class="btn alt" aria-disabled="true">Compatible 32-bit</span><div><strong>Phones with a 32-bit system.</strong> '
                            'Coming with the next update.</div></li>')
         item += ('<li><a id="dl-compatible32" class="btn alt" href="%s">Compatible 32-bit</a><div><strong>Phones with a 32-bit system</strong>, often sold as Android Go edition, '
-                 'Android 8 or newer. The Compatible version built for 32-bit ARM. <code>AbsentMotion-%s-compatible-32bit.apk</code></div></li>') % (self.download_links()["compatible32"], v)
+                 'Android 8 or newer. The Compatible version built for 32-bit ARM. <code>AnterMotion-%s-compatible-32bit.apk</code></div></li>') % (self.download_links()["compatible32"], v)
         if released < (5, 0, 0):
             return item + ('<li><span id="dl-x86" class="btn alt" aria-disabled="true">Intel or AMD</span><div><strong>Chromebooks with Intel or AMD chips.</strong> '
                            'Coming with the next update.</div></li>')
         links = self.download_links()
         return item + ('<li><a id="dl-foss-x86" class="btn alt" href="%s">Latest, Intel or AMD</a><div><strong>Chromebooks with Intel or AMD chips</strong>, Android 13 or newer. '
-                       'The Latest version built for x86_64. <code>AbsentMotion-%s-foss-x86_64.apk</code></div></li>'
+                       'The Latest version built for x86_64. <code>AnterMotion-%s-foss-x86_64.apk</code></div></li>'
                        '<li><a id="dl-compatible-x86" class="btn alt" href="%s">Compatible, Intel or AMD</a><div><strong>Chromebooks with Intel or AMD chips</strong> on Android 9 to 12. '
-                       'The Compatible version built for x86_64. <code>AbsentMotion-%s-compatible-x86_64.apk</code></div></li>') % (links["foss_x86"], v, links["compatible_x86"], v)
+                       'The Compatible version built for x86_64. <code>AnterMotion-%s-compatible-x86_64.apk</code></div></li>') % (links["foss_x86"], v, links["compatible_x86"], v)
 
     def effects_index(self, depth):
         site = self.target == "site"
@@ -792,7 +792,7 @@ class Site:
             prev = '<a rel="prev" href="%s.html">%s %s</a>' % (same[i - 1]["page"], self.back(), escape(same[i - 1]["name"])) if i else "<span></span>"
             nxt = '<a rel="next" href="%s.html">%s %s</a>' % (same[i + 1]["page"], escape(same[i + 1]["name"]), self.forward()) if i + 1 < len(same) else "<span></span>"
             body.append('<nav class="pager" aria-label="%s">%s%s</nav>' % (self.t("More {category} effects", category=category), prev, nxt))
-            self.add(path, self.shell(path, e["name"] + (" | AbsentMotion" if self.locale else " effect | AbsentMotion"), e["description"], "".join(body), "effects", "effect"))
+            self.add(path, self.shell(path, e["name"] + (" | AnterMotion" if self.locale else " effect | AnterMotion"), e["description"], "".join(body), "effects", "effect"))
             if not e["description"]:
                 self.fail(where, "no description")
 
@@ -942,7 +942,7 @@ def add_moved(files, effects, site):
     if site and "download.html" not in files and "index.html" in files:
         page = files["index.html"].decode()
         files["download.html"] = ('<!doctype html>\n%s<head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./"><link rel="canonical" href="%s">'
-                                  '<meta name="robots" content="noindex"><title>Download | AbsentMotion</title></head><body><p><a href="./">Download AbsentMotion</a></p></body></html>\n'
+                                  '<meta name="robots" content="noindex"><title>Download | AnterMotion</title></head><body><p><a href="./">Download AnterMotion</a></p></body></html>\n'
                                   % (re.search(r"<html[^>]*>", page).group(0), SITE_URL)).encode()
     pages = {e["id"]: e["page"] + ".html" for e in effects}
     for old, key in MOVED.items():
@@ -955,7 +955,7 @@ def add_moved(files, effects, site):
             name = re.search(r"<h1>(.*?)</h1>", page).group(1)
             target = clean_link(new) if site else new
             files[stub] = ('<!doctype html>\n%s<head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s">'
-                           '<meta name="robots" content="noindex"><title>%s | AbsentMotion</title></head><body><p><a href="%s">%s</a></p></body></html>\n'
+                           '<meta name="robots" content="noindex"><title>%s | AnterMotion</title></head><body><p><a href="%s">%s</a></p></body></html>\n'
                            % (re.search(r"<html[^>]*>", page).group(0), target, page_url(path) if site else new, name, target, name)).encode()
 
 

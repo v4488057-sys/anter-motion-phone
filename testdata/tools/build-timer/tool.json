@@ -3,7 +3,7 @@
   "name": "Build Timer",
   "version": 1,
   "versionName": "1.0",
-  "creator": "AbsentMotion",
+  "creator": "AnterMotion",
   "description": "Shows at the top of the editor how long you have worked on the project. It pauses when you stop editing.",
   "logo": "logo.svg",
   "api": 2,

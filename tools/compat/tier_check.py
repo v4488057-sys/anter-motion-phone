@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 KOTLIN = ROOT / "shared/kotlin"
-TIER = KOTLIN / "app/absentmotion/Tier.kt"
+TIER = KOTLIN / "app/anter/motion/Tier.kt"
 ENTRY = re.compile(r"^\s*([A-Z][A-Za-z0-9]*)\(R\.string\.([a-z0-9_]+), inCompatible = (true|false)\),?\s*$", re.M)
 
 

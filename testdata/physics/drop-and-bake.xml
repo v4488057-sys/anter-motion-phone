@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<scene title="Physics drop and bake" width="400" height="400" exportWidth="400" exportHeight="400" bgcolor="#ff18202a" totalTime="2999" fps="30" am="app.absentmotion" amver="1002592" amplatform="android">
+<scene title="Physics drop and bake" width="400" height="400" exportWidth="400" exportHeight="400" bgcolor="#ff18202a" totalTime="2999" fps="30" am="app.anter.motion" amver="1002592" amplatform="android">
   <shape id="1" label="Ball" startTime="0" endTime="2999" fillType="color" s=".circle">
     <transform><location value="112,55,0"/></transform>
     <fillColor value="#ff4ed4ac"/><property name="size" type="vec2" value="20,20"/>

@@ -12,5 +12,5 @@ case "$(uname -s)" in Darwin) os=darwin; lib=libamfx.dylib ;; *) os=linux; lib=l
 clang++ -std=c++17 -O2 -Wall -Wextra -Werror -shared -fPIC -I"$cpp" -I"$JAVA_HOME/include" -I"$JAVA_HOME/include/$os" \
     "$cpp/audio_dsp.cpp" "$cpp/audio_fx_jni.cpp" -o "$out/$lib"
 [ "${1:-}" = "--lib" ] && exit 0
-./gradlew :app:testFossDebugUnitTest --tests 'app.absentmotion.audio.NativeFxTest' --rerun -q
+./gradlew :app:testFossDebugUnitTest --tests 'app.anter.motion.audio.NativeFxTest' --rerun -q
 echo "JVM tests against the host DSP library passed"

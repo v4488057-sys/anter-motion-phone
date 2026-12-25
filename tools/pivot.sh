@@ -25,5 +25,5 @@ clang++ -shared -o "$out/libampivot.dylib" "$out/pivot_jni.o" "$out"/obj/*.o \
     -framework CoreText -framework CoreGraphics -framework CoreFoundation -framework Foundation -framework Metal \
     -framework QuartzCore -framework ApplicationServices
 [ "${1:-}" = "--lib" ] && exit 0
-./gradlew :app:testFossDebugUnitTest --tests 'app.absentmotion.editor.PivotEngineTest' --rerun -q
+./gradlew :app:testFossDebugUnitTest --tests 'app.anter.motion.editor.PivotEngineTest' --rerun -q
 echo "pivot tests against the host engine passed"

@@ -130,7 +130,7 @@ def write_png(path, size, rounded=True):
         fh.write(png_bytes(raster(size, rounded)))
 
 def write_rasters(root):
-    write_ico(os.path.join(root, "windows/AbsentMotion.ico"), [16, 20, 24, 32, 40, 48, 64, 128, 256])
+    write_ico(os.path.join(root, "windows/AnterMotion.ico"), [16, 20, 24, 32, 40, 48, 64, 128, 256])
     write_ico(os.path.join(root, "site/assets/favicon.ico"), [16, 32, 48])
     write_png(os.path.join(root, "docs/logo.png"), 512)
     write_png(os.path.join(root, "fastlane/metadata/android/en-US/images/icon.png"), 512)

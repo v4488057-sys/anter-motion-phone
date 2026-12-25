@@ -88,7 +88,7 @@
     <string name="export_save_gif">GIF’i kaydet</string>
     <string name="export_save_image">Görseli kaydet</string>
     <string name="export_saving">Kaydediliyor…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Dışa aktarma tamamlanana kadar AnterMotion\'ı açık tutun ve ekranınızı kapatmayın.</string>
+    <string name="keep_anter_open_and_your_screen">Dışa aktarma tamamlanana kadar AnterMotion\'ı açık tutun ve ekranınızı kapatmayın.</string>
     <string name="gif">GIF</string>
     <string name="export">Dışa aktar</string>
     <string name="also_keep_a_copy_as_a">Ayrıca Şablon olarak bir kopya sakla</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Bu proje açılamadı</string>
     <string name="restore">Geri yükle</string>
     <string name="discard">Vazgeç</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion beklenmedik şekilde kapandı</string>
+    <string name="app_closed_unexpectedly">AnterMotion beklenmedik şekilde kapandı</string>
     <string name="restore_this_version">Bu sürüm geri yüklensin mi?</string>
     <string name="no_earlier_versions_yet_a_version">Henüz daha eski sürüm yok. Proje her açıldığında veya kapatıldığında ve siz düzenlerken her iki dakikada bir sürüm saklanır.</string>
     <string name="still_working">Hâlâ çalışıyor…</string>
@@ -3341,7 +3341,6 @@
     <string name="timing_in">Giriş</string>
     <string name="timing_out">Çıkış</string>
     <string name="timing_change">Değişim</string>
-    <string name="update_ios_body">Yeni .ipa dosyasını absentmotion.com adresinden indir ve bunu nasıl kurduysan aynı şekilde kur. Projelerin kalır.</string>
     <string name="update_open_website">Web sitesini aç</string>
     <string name="fx_bumpmap2_name">Kabartma haritası 2</string>
     <string name="fx_bumpmap2_description">Katmanı hareket ettirilebilir bir parlamayla ve altı yüzey dokusundan birini seçerek aydınlatır.</string>

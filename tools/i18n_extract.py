@@ -25,8 +25,8 @@ SKIP_CALLS = {'Log', 'i', 'w', 'e', 'd', 'v', 'Regex', 'split', 'startsWith', 'e
               'tween', 'key', 'node', 'child', 'children', 'property', 'prop', 'number', 'string', 'float', 'int', 'bool', 'value', 'values',
               'setNumber', 'setGain', 'edit', 'endGesture'}
 MAPS = {'mapOf', 'linkedMapOf', 'hashMapOf', 'mutableMapOf'}
-KEEP = {'AbsentMotion', 'Alight Motion', 'Roboto'}
-REWRITE_IMPORTS = ['import androidx.compose.ui.res.stringResource', 'import app.absentmotion.R']
+KEEP = {'AnterMotion', 'Alight Motion', 'Roboto'}
+REWRITE_IMPORTS = ['import androidx.compose.ui.res.stringResource', 'import app.anter.motion.R']
 FOLDERS = {'en': 'values', 'id': 'values-in', 'hi': 'values-hi', 'pt-BR': 'values-pt-rBR', 'es': 'values-es', 'fil': 'values-fil',
            'vi': 'values-vi', 'th': 'values-th', 'ms': 'values-ms', 'ar': 'values-ar', 'fa': 'values-fa', 'tr': 'values-tr', 'ru': 'values-ru', 'bn': 'values-bn',
            'es-ES': 'values-es-rES', 'ur': 'values-ur', 'ja': 'values-ja', 'ko': 'values-ko', 'zh-TW': 'values-zh-rTW', 'zh-CN': 'values-zh-rCN',
@@ -274,7 +274,7 @@ def make_key(text, taken):
 def add_imports(src):
     package = re.search(r'^package\s+([\w.]+)', src, re.M)
     needed = [i for i in REWRITE_IMPORTS if not re.search('^' + re.escape(i) + '$', src, re.M)]
-    if package and package.group(1) == 'app.absentmotion':
+    if package and package.group(1) == 'app.anter.motion':
         needed = [i for i in needed if not i.endswith('.R')]
     if not needed:
         return src
@@ -497,8 +497,8 @@ def selftest():
     assert xml_escape('Don\'t @ "x" & <b>') == 'Don\\\'t @ \\"x\\" &amp; &lt;b&gt;'
     assert xml_escape('@home') == '\\@home'
     assert xml_unescape(xml_escape("It's 100% <ok>\nnext")) == "It's 100% <ok>\nnext"
-    assert add_imports('package app.absentmotion.ui\n\nimport a.B\n\nfun x() {}') == \
-        'package app.absentmotion.ui\n\nimport a.B\n' + '\n'.join(REWRITE_IMPORTS) + '\n\nfun x() {}'
+    assert add_imports('package app.anter.motion.ui\n\nimport a.B\n\nfun x() {}') == \
+        'package app.anter.motion.ui\n\nimport a.B\n' + '\n'.join(REWRITE_IMPORTS) + '\n\nfun x() {}'
     assert stray_percent('%1$d%%', '%1$d %') and stray_percent('%1$s', '%1$s 50%') and not stray_percent('%1$d%%', '%%%1$d') and not stray_percent('100%', '100 %')
     assert needs_rlm('4K اور') and not needs_rlm(RLM + '4K اور') and not needs_rlm('اور 4K') and not needs_rlm('4K export')
     import tempfile

@@ -233,7 +233,7 @@ class WebsiteSearchTest(unittest.TestCase):
             self.assertIn('<meta property="og:url" content="%s">' % url, html)
             self.assertIn('og:image" content="%sassets/og.png"' % sb.SITE_URL, html)
         blocks = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', self.files["index.html"].decode())]
-        self.assertEqual(("WebSite", "AbsentMotion"), (blocks[0]["@type"], blocks[0]["name"]))
+        self.assertEqual(("WebSite", "AnterMotion"), (blocks[0]["@type"], blocks[0]["name"]))
         app = blocks[1]["@graph"][0]
         self.assertEqual(("SoftwareApplication", "0"), (app["@type"], app["offers"]["price"]))
         self.assertNotIn("ld+json", self.files["getting-started.html"].decode())

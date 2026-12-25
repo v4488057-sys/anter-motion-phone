@@ -2,7 +2,7 @@
 
 Android video editor & motion graphics tool: layers on a timeline, keyframes with easing curves, effects, text, audio, export to MP4/MOV/MKV/WebM/GIF.
 
-A personal fork of AbsentMotion with a new name, violet accent, own signing key and release pipeline. No ads, no accounts, no subscriptions.
+A personal fork of the upstream editor with a new name, violet accent, own signing key and release pipeline. No ads, no accounts, no subscriptions.
 
 ## Get it
 

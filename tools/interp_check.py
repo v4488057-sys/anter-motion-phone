@@ -154,7 +154,7 @@ def scene_xml(height, fps, total, layers):
   </shape>
 """)
     return (f"""<?xml version='1.0' encoding='UTF-8' ?>
-<scene title="interp-{height}" width="{width}" height="{height}" fps="{fps}" totalTime="{total}" bgcolor="#ff000000" am="app.absentmotion" amplatform="android">
+<scene title="interp-{height}" width="{width}" height="{height}" fps="{fps}" totalTime="{total}" bgcolor="#ff000000" am="app.anter.motion" amplatform="android">
 """ + "".join(media) + "".join(shapes) + "</scene>\n")
 
 
@@ -187,7 +187,7 @@ def export(scene, height, fps, extra):
     adb("shell", "rm", "-rf", f"{DEVICE_DIR}/export.seq")
     adb("shell", "am", "force-stop", PKG)
     adb("logcat", "-c")
-    adb("shell", "am", "start", "-n", f"{PKG}/app.absentmotion.MainActivity", "--es", "xml", scene, "--es", "export", "sequence",
+    adb("shell", "am", "start", "-n", f"{PKG}/app.anter.motion.MainActivity", "--es", "xml", scene, "--es", "export", "sequence",
         "--ei", "short", str(height), "--ei", "fps", str(fps), "--es", "format", "png", *extra)
     log = ""
     for _ in range(3600):

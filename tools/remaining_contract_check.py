@@ -27,8 +27,8 @@ def read(path):
 
 
 def kotlin_path(relative):
-    android = 'android/src/main/kotlin/app/absentmotion/' + relative
-    return android if (ROOT / android).exists() else 'shared/kotlin/app/absentmotion/' + relative
+    android = 'android/src/main/kotlin/app/anter/motion/' + relative
+    return android if (ROOT / android).exists() else 'shared/kotlin/app/anter/motion/' + relative
 
 
 def source(path):
@@ -51,7 +51,7 @@ class RemainingContracts(unittest.TestCase):
         self.assertRegex(text, r'fun finishWheelScrub\(\) \{\s*motion = scope\.launch \{\s*kotlinx\.coroutines\.delay\(120\)[^}]*settle\(\)')
 
     def test_test_intents_handle_closed_engines_and_preserve_cancellation(self):
-        text = source('android/src/debug/kotlin/app/absentmotion/TestHooks.kt')
+        text = source('android/src/debug/kotlin/app/anter/motion/TestHooks.kt')
         self.assertIn('if (e.message != "engine closed") throw e', text)
         self.assertIn('catch (e: kotlinx.coroutines.CancellationException)', text)
 

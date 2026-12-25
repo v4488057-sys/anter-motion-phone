@@ -88,7 +88,7 @@
     <string name="export_save_gif">‏GIF محفوظ کریں</string>
     <string name="export_save_image">تصویر محفوظ کریں</string>
     <string name="export_saving">محفوظ ہو رہا ہے…</string>
-    <string name="keep_absentmotion_open_and_your_screen">ایکسپورٹ مکمل ہونے تک AnterMotion کھلا اور اسکرین آن رکھیں۔</string>
+    <string name="keep_anter_open_and_your_screen">ایکسپورٹ مکمل ہونے تک AnterMotion کھلا اور اسکرین آن رکھیں۔</string>
     <string name="gif">GIF</string>
     <string name="export">ایکسپورٹ</string>
     <string name="also_keep_a_copy_as_a">ایک کاپی ٹیمپلیٹ کے طور پر بھی رکھیں</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">یہ پروجیکٹ کھولا نہیں جا سکا</string>
     <string name="restore">بحال کریں</string>
     <string name="discard">مسترد کریں</string>
-    <string name="absentmotion_closed_unexpectedly">‏AnterMotion غیر متوقع طور پر بند ہو گیا</string>
+    <string name="app_closed_unexpectedly">‏AnterMotion غیر متوقع طور پر بند ہو گیا</string>
     <string name="restore_this_version">یہ ورژن بحال کریں؟</string>
     <string name="no_earlier_versions_yet_a_version">ابھی کوئی پرانا ورژن نہیں۔ پروجیکٹ ہر بار کھلنے یا بند ہونے پر، اور ایڈٹنگ کے دوران ہر دو منٹ میں ایک ورژن محفوظ کیا جاتا ہے۔</string>
     <string name="still_working">ابھی کام جاری ہے…</string>
@@ -3341,7 +3341,6 @@
     <string name="timing_in">ان</string>
     <string name="timing_out">آؤٹ</string>
     <string name="timing_change">تبدیلی</string>
-    <string name="update_ios_body">‏absentmotion.com سے نئی .ipa ڈاؤن لوڈ کریں اور اسے اسی طرح انسٹال کریں جیسے آپ نے یہ والی انسٹال کی تھی۔ آپ کے پروجیکٹ برقرار رہتے ہیں۔</string>
     <string name="update_open_website">ویب سائٹ کھولیں</string>
     <string name="fx_bumpmap2_name">بمپ میپ 2</string>
     <string name="fx_bumpmap2_description">ایک متحرک ہائی لائٹ اور چھ سطحی ساخت میں سے انتخاب کے ساتھ لیئر کو روشن کرتا ہے۔</string>

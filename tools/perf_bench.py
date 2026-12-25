@@ -64,7 +64,7 @@ def text_layer(k):
     effects = "".join(EFFECTS[(k + i) % len(EFFECTS)] for i in range(2 + k % 2))
     return (f'<text id="{500 + k}" label="t{k}" {layer_times()} fillType="color" size="{14 + k % 5 * 3}" wrapWidth="900" align="center">'
             f'<transform>{moving(540, 120 + 85 * k, 540 + (k % 3 - 1) * 200, 1800 - 85 * k)}</transform>'
-            f'<fillColor value="#ffffffff"/><content>Benchmark line {k} AbsentMotion</content>{effects}</text>')
+            f'<fillColor value="#ffffffff"/><content>Benchmark line {k} AnterMotion</content>{effects}</text>')
 
 
 def group_layer():
@@ -96,7 +96,7 @@ def run(work, seconds, label, videos, extras):
     adb("push", xml, f"{DEVICE_DIR}/perfbench.xml")
     adb("shell", "am", "force-stop", PKG)
     adb("logcat", "-c")
-    adb("shell", "am", "start", "-n", f"{PKG}/app.absentmotion.MainActivity", "--es", "xml", f"{DEVICE_DIR}/perfbench.xml", "--ei", "bench", seconds, *extras)
+    adb("shell", "am", "start", "-n", f"{PKG}/app.anter.motion.MainActivity", "--es", "xml", f"{DEVICE_DIR}/perfbench.xml", "--ei", "bench", seconds, *extras)
     deadline = time.time() + 600 + 4 * seconds
     while not (log := adb("logcat", "-d", "-s", "AMBench")).rstrip().endswith("done"):
         if time.time() > deadline:

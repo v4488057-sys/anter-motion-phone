@@ -88,7 +88,7 @@
     <string name="export_save_gif">GIF speichern</string>
     <string name="export_save_image">Bild speichern</string>
     <string name="export_saving">Wird gespeichert…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Lass AnterMotion geöffnet und den Bildschirm eingeschaltet, bis der Export abgeschlossen ist.</string>
+    <string name="keep_anter_open_and_your_screen">Lass AnterMotion geöffnet und den Bildschirm eingeschaltet, bis der Export abgeschlossen ist.</string>
     <string name="gif">GIF</string>
     <string name="export">Exportieren</string>
     <string name="also_keep_a_copy_as_a">Auch eine Kopie als Vorlage speichern</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Dieses Projekt konnte nicht geöffnet werden</string>
     <string name="restore">Wiederherstellen</string>
     <string name="discard">Verwerfen</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion wurde unerwartet geschlossen</string>
+    <string name="app_closed_unexpectedly">AnterMotion wurde unerwartet geschlossen</string>
     <string name="restore_this_version">Diese Version wiederherstellen?</string>
     <string name="no_earlier_versions_yet_a_version">Noch keine früheren Versionen. Eine Version wird bei jedem Öffnen und Schließen des Projekts sowie während der Bearbeitung alle zwei Minuten gespeichert.</string>
     <string name="still_working">Wird noch bearbeitet…</string>
@@ -3341,7 +3341,6 @@
     <string name="timing_in">In</string>
     <string name="timing_out">Out</string>
     <string name="timing_change">Änderung</string>
-    <string name="update_ios_body">Lade die neue .ipa von absentmotion.com herunter und installiere sie auf dieselbe Weise wie diese. Deine Projekte bleiben erhalten.</string>
     <string name="update_open_website">Website öffnen</string>
     <string name="fx_bumpmap2_name">Reliefkarte 2</string>
     <string name="fx_bumpmap2_description">Beleuchtet die Ebene mit einem verschiebbaren Glanzlicht und einer Auswahl von sechs Oberflächenstrukturen.</string>

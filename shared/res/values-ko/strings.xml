@@ -88,7 +88,7 @@
     <string name="export_save_gif">GIF 저장</string>
     <string name="export_save_image">이미지 저장</string>
     <string name="export_saving">저장 중…</string>
-    <string name="keep_absentmotion_open_and_your_screen">내보내기가 끝날 때까지 AnterMotion을 열어 두고 화면을 켜 두세요.</string>
+    <string name="keep_anter_open_and_your_screen">내보내기가 끝날 때까지 AnterMotion을 열어 두고 화면을 켜 두세요.</string>
     <string name="gif">GIF</string>
     <string name="export">내보내기</string>
     <string name="also_keep_a_copy_as_a">템플릿으로 사본도 저장</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">프로젝트를 열 수 없습니다</string>
     <string name="restore">복원</string>
     <string name="discard">버리기</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion이 예기치 않게 종료되었습니다</string>
+    <string name="app_closed_unexpectedly">AnterMotion이 예기치 않게 종료되었습니다</string>
     <string name="restore_this_version">이 버전을 복원할까요?</string>
     <string name="no_earlier_versions_yet_a_version">이전 버전이 없습니다. 프로젝트를 열거나 닫을 때마다, 편집 중에는 2분마다 버전이 저장됩니다.</string>
     <string name="still_working">계속 작업 중…</string>
@@ -3297,7 +3297,6 @@
     <string name="timing_in">인</string>
     <string name="timing_out">아웃</string>
     <string name="timing_change">변화</string>
-    <string name="update_ios_body">absentmotion.com에서 새 .ipa를 다운로드하고 이번에 설치한 것과 같은 방법으로 설치하세요. 프로젝트는 그대로 유지됩니다.</string>
     <string name="update_open_website">웹사이트 열기</string>
     <string name="fx_bumpmap2_name">범프 맵 2</string>
     <string name="fx_bumpmap2_description">움직일 수 있는 하이라이트와 여섯 가지 표면 질감 중 하나로 레이어에 빛을 비춥니다.</string>

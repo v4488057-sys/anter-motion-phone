@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 URL = "https://fonts.google.com/metadata/fonts"
 RAW = "https://raw.githubusercontent.com/google/fonts/%s/%s"
 COMMIT = "47d54ca1ebb14fd864695f1d39dc734f39017c33"
-OUT = ROOT / "shared/kotlin/app/absentmotion/fonts/FontCatalog.kt"
+OUT = ROOT / "shared/kotlin/app/anter/motion/fonts/FontCatalog.kt"
 MANIFEST = ROOT / "tools/fonts_manifest.json"
 ASSETS = ROOT / "shared/assets/fonts"
 SOURCES = ROOT / "build/fontsrc"
@@ -123,7 +123,7 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 def fetch_url(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "AbsentMotion-gen_fonts/1.0"})
+    request = urllib.request.Request(url, headers={"User-Agent": "AnterMotion-gen_fonts/1.0"})
     return urllib.request.urlopen(request, timeout=120).read()
 
 def load(source):
@@ -294,7 +294,7 @@ def apply_categories(manifest, families):
         entry["category"] = BUILTIN[family].get("category") or CATEGORIES[by_name[family]["category"]]
         entry["popularity"] = by_name[family]["popularity"]
 
-HEADER = '''package app.absentmotion.fonts
+HEADER = '''package app.anter.motion.fonts
 
 data class FontEntry(val name: FontName, val category: Int, val languages: Set<Int>, val bundled: Boolean = false)
 object FontCatalog {
@@ -392,7 +392,7 @@ def write_notices(manifest):
 
 SECTION = """### Google Fonts
 
-AbsentMotion contains %(built)d font families that work without a network connection, and offers %(more)d more that the
+AnterMotion contains %(built)d font families that work without a network connection, and offers %(more)d more that the
 app downloads from Google's font servers (`fonts.googleapis.com`, `fonts.gstatic.com`) when a user picks one. A downloaded
 family keeps its own licence: the SIL Open Font License 1.1, the Apache License 2.0 or the Ubuntu Font Licence 1.0, as stated
 for that family at https://fonts.google.com/. Text a user sets in any of these fonts belongs to the user.

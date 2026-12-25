@@ -9,4 +9,4 @@ clang -std=c11 -O2 -fPIC -funsigned-char -w -DNDEBUG -DQUICKJS_NG_BUILD -D_GNU_S
 clang -std=c11 -O2 -shared -fPIC -funsigned-char -Wall -Wextra -Werror -Wno-unused-parameter -DAM_TOOL_LEAKS -DQUICKJS_NG_BUILD -D_GNU_SOURCE -Ithird_party/quickjs -I"$JAVA_HOME/include" -I"$JAVA_HOME/include/$os" \
     shared/cpp/tool_core.c shared/cpp/tool_jni.c shared/cpp/tool_wasm.c "$out/quickjs.o" -lm -o "$out/$lib"
 [ "${1:-}" = "--lib" ] && exit 0
-./gradlew :app:testFossDebugUnitTest --tests 'app.absentmotion.tools.custom.*' --rerun -q
+./gradlew :app:testFossDebugUnitTest --tests 'app.anter.motion.tools.custom.*' --rerun -q

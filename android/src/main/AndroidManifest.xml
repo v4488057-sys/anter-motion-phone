@@ -172,7 +172,7 @@
             </intent-filter>
         </receiver>
 
-        <meta-data android:name="app.absentmotion.variant" android:value="${variant}" />
+        <meta-data android:name="app.anter.motion.variant" android:value="${variant}" />
 
         <service
             android:name=".engine.VulkanProbeService"

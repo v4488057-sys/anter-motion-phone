@@ -51,7 +51,7 @@ RULES = {'uk': 'Write natural modern Ukrainian for an app interface (never Russi
          'fil': 'Filipino video apps keep many English editing terms (layer, keyframe, preset, export, template); use them as the glossary says. '
                 'Write the count placeholder in every plural form, including "one" (it also covers 2, 3, 5, 7, 8, 10 ...), unless the English text has none.'}
 EFFECT_I18N = EFFECTS / 'i18n'
-CATALOG_KT = KOTLIN / 'app/absentmotion/effects/EffectCatalog.kt'
+CATALOG_KT = KOTLIN / 'app/anter/motion/effects/EffectCatalog.kt'
 NOT_EFFECTS = {'index', 'releases', 'foreign'}
 API = 'https://api.deepseek.com/chat/completions'
 TERMS = ['layer', 'keyframe', 'effect', 'export', 'project', 'timeline', 'template', 'preset', 'clip', 'group', 'mask', 'blending mode',
@@ -59,7 +59,7 @@ TERMS = ['layer', 'keyframe', 'effect', 'export', 'project', 'timeline', 'templa
          'volume', 'audio', 'video', 'image', 'shape', 'text', 'font', 'border', 'shadow', 'color', 'fill', 'gradient', 'stroke', 'camera',
          'playhead', 'undo', 'redo', 'duplicate', 'media', 'asset', 'caption', 'voice-over', 'background', 'parent layer', 'null object',
          'motion tracking', 'motion blur', 'chroma key', 'settings', 'preview', 'render', 'thumbnail', 'bookmark', 'vector', 'element']
-KEEP = ['AbsentMotion', 'Alight Motion', 'CapCut']
+KEEP = ['AnterMotion', 'Alight Motion', 'CapCut']
 SOURCE_REF = re.compile(r'R\.(string|plurals)\.([A-Za-z0-9_]+)')
 lock = threading.Lock()
 usage = {'calls': 0, 'prompt': 0, 'completion': 0, 'failed': 0}
@@ -325,11 +325,11 @@ def system_prompt(language, glossary):
     name = LANGUAGES[language]
     forms = ', '.join(QUANTITIES[language])
     terms = '; '.join(f'{k} = {v}' for k, v in glossary.items()) if glossary else ''
-    return (f'You translate the user interface of AbsentMotion, an Android video editing app like Alight Motion and CapCut, from English into {name}.\n'
+    return (f'You translate the user interface of AnterMotion, an Android video editing app like Alight Motion and CapCut, from English into {name}.\n'
             f'Rules:\n'
             f'- Natural, short UI wording that popular video-editing apps use in {name}. Buttons, tabs and labels stay concise; sentences sound native, not literal.\n'
             f'- Use the normal capitalisation of {name} UI text (English Title Case does not carry over).\n'
-            f'- Keep product names exactly: AbsentMotion, Alight Motion, CapCut.\n'
+            f'- Keep product names exactly: AnterMotion, Alight Motion, CapCut.\n'
             f'- Keep units, format and codec names unchanged: MP4, MOV, WebM, MKV, GIF, PNG, JPEG, WebP, BMP, SVG, H.264, H.265, HEVC, AVC, AV1, VP9, APV, '
             f'AAC, Opus, FLAC, WAV, MP3, OGG, M4A, fps, kbps, Mbps, MB, GB, dB, Hz, kHz, ms, px, 4K, 1080p, 720p, HDR, SDR, RGB, HSL, Q, AI, LUT.\n'
             f'- Placeholders such as %1$s and %2$s must appear exactly as written, once each; the order may change to fit the grammar. Keep \\n line breaks.\n'

@@ -33,7 +33,7 @@ lock() {
 }
 unlock() { python3 -c 'import fcntl; fcntl.flock(9, fcntl.LOCK_UN)'; exec 9>&-; }
 excerpt() {
-    grep -E "$1" "$2" | sed 's|file://[^ ]*/shared/kotlin/app/absentmotion/||' | head -40 >&2
+    grep -E "$1" "$2" | sed 's|file://[^ ]*/shared/kotlin/app/anter/motion/||' | head -40 >&2
     sed -n '/What went wrong/,/^\* Try/p' "$2" | grep -v '^\* Try' | head -12 >&2
 }
 version_code=$(sed -n 's/^versionCode=//p' version.properties)
@@ -86,7 +86,7 @@ publish|if [ -f tools/publish_forbidden.txt ]; then sh tools/publish_check.sh; e
 ui-contract|python3 tools/ui_contract_check.py|update the contract or the UI
 remaining-contract|python3 tools/remaining_contract_check.py|update the contract or the code
 tool-regressions|python3 tools/bug_regression_check.py|the tool scripts regressed
-tier|python3 tools/compat/tier_check.py|gate the feature with Tier.has or Tier.choice (shared/kotlin/app/absentmotion/Tier.kt)
+tier|python3 tools/compat/tier_check.py|gate the feature with Tier.has or Tier.choice (shared/kotlin/app/anter/motion/Tier.kt)
 parity|python3 tools/parity_check.py|list the desktop gap in tools/parity.json, or build the feature for the desktop
 cutout-clean|sh tools/cutout_clean.sh|the cut-out clean-up host test
 textanim|sh tools/textanim.sh|the text animation host tests

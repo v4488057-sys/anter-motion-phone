@@ -29,7 +29,7 @@ Job *job(jlong handle) { return reinterpret_cast<Job *>(handle); }
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_ai_Whisper_nativeOpen(JNIEnv *env, jobject, jstring path, jint heads) {
+Java_app_anter_motion_ai_Whisper_nativeOpen(JNIEnv *env, jobject, jstring path, jint heads) {
     const char *chars = path ? env->GetStringUTFChars(path, nullptr) : nullptr;
     if (!chars) return 0;
     whisper_context_params params = whisper_context_default_params();
@@ -54,12 +54,12 @@ Java_app_absentmotion_ai_Whisper_nativeOpen(JNIEnv *env, jobject, jstring path, 
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_ai_Whisper_nativeCancel(JNIEnv *, jobject, jlong handle) {
+Java_app_anter_motion_ai_Whisper_nativeCancel(JNIEnv *, jobject, jlong handle) {
     if (Job *j = job(handle)) j->cancel = true;
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_ai_Whisper_nativeClose(JNIEnv *, jobject, jlong handle) {
+Java_app_anter_motion_ai_Whisper_nativeClose(JNIEnv *, jobject, jlong handle) {
     Job *j = job(handle);
     if (!j) return;
     whisper_free(j->ctx);
@@ -123,13 +123,13 @@ static jbyteArray runWhisper(JNIEnv *env, jlong handle, jfloatArray pcm, const c
 }
 
 extern "C" JNIEXPORT jbyteArray JNICALL
-Java_app_absentmotion_ai_Whisper_nativeRun(JNIEnv *env, jobject, jlong handle, jfloatArray pcm, jboolean english,
+Java_app_anter_motion_ai_Whisper_nativeRun(JNIEnv *env, jobject, jlong handle, jfloatArray pcm, jboolean english,
                                               jobject listener) {
     return runWhisper(env, handle, pcm, english ? "en" : "auto", listener);
 }
 
 extern "C" JNIEXPORT jbyteArray JNICALL
-Java_app_absentmotion_ai_Whisper_nativeRunLanguage(JNIEnv *env, jobject, jlong handle, jfloatArray pcm, jstring language,
+Java_app_anter_motion_ai_Whisper_nativeRunLanguage(JNIEnv *env, jobject, jlong handle, jfloatArray pcm, jstring language,
                                                       jobject listener) {
     const char *chars = language ? env->GetStringUTFChars(language, nullptr) : nullptr;
     jbyteArray result = runWhisper(env, handle, pcm, chars ? chars : "auto", listener);

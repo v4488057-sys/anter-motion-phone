@@ -36,7 +36,7 @@ static std::string Utf8(JNIEnv* env, jstring value) {
     return out;
 }
 
-extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativePlaces(JNIEnv* env, jclass, jstring xml, jlongArray ids, jdoubleArray times) {
+extern "C" JNIEXPORT jfloatArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativePlaces(JNIEnv* env, jclass, jstring xml, jlongArray ids, jdoubleArray times) {
     const std::string text = Utf8(env, xml);
     am::Scene scene;
     std::string error;
@@ -66,7 +66,7 @@ extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngin
     return result;
 }
 
-extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeSelectionQuad(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
+extern "C" JNIEXPORT jfloatArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeSelectionQuad(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
     const std::string text = Utf8(env, xml);
     am::Scene scene;
     std::string error;
@@ -88,14 +88,14 @@ extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngin
     return result;
 }
 
-extern "C" JNIEXPORT jstring JNICALL Java_app_absentmotion_editor_PivotEngine_nativeShapeOutline(JNIEnv* env, jclass, jstring xml, jfloat t, jboolean rounded) {
+extern "C" JNIEXPORT jstring JNICALL Java_app_anter_motion_editor_PivotEngine_nativeShapeOutline(JNIEnv* env, jclass, jstring xml, jfloat t, jboolean rounded) {
     const std::string text = Utf8(env, xml);
     std::string svg;
     const bool made = am::ShapeOutlineSvg(text, t, rounded, &svg);
     return made ? env->NewStringUTF(svg.c_str()) : nullptr;
 }
 
-extern "C" JNIEXPORT jbooleanArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeShapeHits(JNIEnv* env, jclass, jstring xml, jfloat t, jfloatArray points) {
+extern "C" JNIEXPORT jbooleanArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeShapeHits(JNIEnv* env, jclass, jstring xml, jfloat t, jfloatArray points) {
     const std::string text = Utf8(env, xml);
     am::Scene scene;
     std::string error;
@@ -131,7 +131,7 @@ static jbyteArray Alphas(JNIEnv* env, int width, int height, const std::function
     return result;
 }
 
-extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeLayerBounds(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
+extern "C" JNIEXPORT jfloatArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeLayerBounds(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
     am::Scene scene;
     if (!ParsedScene(env, xml, &scene)) return nullptr;
     const am::Layer* layer = scene.layer(id);
@@ -146,7 +146,7 @@ extern "C" JNIEXPORT jfloatArray JNICALL Java_app_absentmotion_editor_PivotEngin
     return result;
 }
 
-extern "C" JNIEXPORT jlongArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeHits(JNIEnv* env, jclass, jstring xml, jdouble t, jfloatArray points) {
+extern "C" JNIEXPORT jlongArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeHits(JNIEnv* env, jclass, jstring xml, jdouble t, jfloatArray points) {
     am::Scene scene;
     if (!ParsedScene(env, xml, &scene)) return nullptr;
     const am::SceneScope scope(scene);
@@ -162,7 +162,7 @@ extern "C" JNIEXPORT jlongArray JNICALL Java_app_absentmotion_editor_PivotEngine
     return result;
 }
 
-extern "C" JNIEXPORT jbyteArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeDrawn(JNIEnv* env, jclass, jstring xml, jdouble t) {
+extern "C" JNIEXPORT jbyteArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeDrawn(JNIEnv* env, jclass, jstring xml, jdouble t) {
     am::Scene scene;
     if (!ParsedScene(env, xml, &scene) || scene.width <= 0 || scene.height <= 0) return nullptr;
     const am::SceneScope scope(scene);
@@ -171,7 +171,7 @@ extern "C" JNIEXPORT jbyteArray JNICALL Java_app_absentmotion_editor_PivotEngine
     return Alphas(env, scene.width, scene.height, [&](SkCanvas* canvas) { am::DrawScene(canvas, scene, t, none); });
 }
 
-extern "C" JNIEXPORT jbyteArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativeDrawnPreview(JNIEnv* env, jclass, jstring xml, jdouble t, jint width, jint height, jfloat scale, jfloat dx, jfloat dy) {
+extern "C" JNIEXPORT jbyteArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativeDrawnPreview(JNIEnv* env, jclass, jstring xml, jdouble t, jint width, jint height, jfloat scale, jfloat dx, jfloat dy) {
     am::Scene scene;
     if (!ParsedScene(env, xml, &scene) || scene.width <= 0 || scene.height <= 0 || width <= 0 || height <= 0) return nullptr;
     const am::SceneScope scope(scene);
@@ -184,7 +184,7 @@ extern "C" JNIEXPORT jbyteArray JNICALL Java_app_absentmotion_editor_PivotEngine
     });
 }
 
-extern "C" JNIEXPORT jbyteArray JNICALL Java_app_absentmotion_editor_PivotEngine_nativePointMarks(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
+extern "C" JNIEXPORT jbyteArray JNICALL Java_app_anter_motion_editor_PivotEngine_nativePointMarks(JNIEnv* env, jclass, jstring xml, jlong id, jdouble t) {
     am::Scene scene;
     if (!ParsedScene(env, xml, &scene) || scene.width <= 0 || scene.height <= 0) return nullptr;
     const am::Layer* layer = scene.layer(id);

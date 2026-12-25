@@ -88,7 +88,7 @@
     <string name="export_save_gif">GIF opslaan</string>
     <string name="export_save_image">Afbeelding opslaan</string>
     <string name="export_saving">Opslaan…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Houd AnterMotion open en je scherm aan tot het exporteren klaar is.</string>
+    <string name="keep_anter_open_and_your_screen">Houd AnterMotion open en je scherm aan tot het exporteren klaar is.</string>
     <string name="gif">GIF</string>
     <string name="export">Exporteren</string>
     <string name="also_keep_a_copy_as_a">Ook een kopie bewaren als sjabloon</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Kan dit project niet openen</string>
     <string name="restore">Herstellen</string>
     <string name="discard">Weggooien</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion is onverwacht gesloten</string>
+    <string name="app_closed_unexpectedly">AnterMotion is onverwacht gesloten</string>
     <string name="restore_this_version">Deze versie herstellen?</string>
     <string name="no_earlier_versions_yet_a_version">Nog geen eerdere versies. Er wordt een versie bewaard telkens als het project wordt geopend of gesloten, en elke twee minuten terwijl je bewerkt.</string>
     <string name="still_working">Nog bezig…</string>
@@ -3341,7 +3341,6 @@
     <string name="timing_in">In</string>
     <string name="timing_out">Uit</string>
     <string name="timing_change">Wijziging</string>
-    <string name="update_ios_body">Download de nieuwe .ipa van absentmotion.com en installeer die op dezelfde manier als deze. Je projecten blijven bewaard.</string>
     <string name="update_open_website">Website openen</string>
     <string name="fx_bumpmap2_name">Bumpmap 2</string>
     <string name="fx_bumpmap2_description">Verlicht de laag met een verplaatsbare glans en een keuze uit zes oppervlaktestructuren.</string>

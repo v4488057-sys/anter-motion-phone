@@ -816,7 +816,7 @@ descriptions of the format. No code from these projects is in AbsentMotion; they
 
 ### Beat and onset detection algorithms
 
-The beat marker and Beat Link detector (`shared/kotlin/app/absentmotion/audio/Beats.kt`) implements a Kotlin port of the
+The beat marker and Beat Link detector (`shared/kotlin/app/anter/motion/audio/Beats.kt`) implements a Kotlin port of the
 SuperFlux onset detection function and the librosa tempogram and dynamic-programming beat tracker:
 
 - **librosa** (https://github.com/librosa/librosa), ISC License:
@@ -846,7 +846,7 @@ SuperFlux onset detection function and the librosa tempogram and dynamic-program
 
 ### Time Slice effect references (no code included)
 
-The Time Slice effect (`shared/cpp/styles.cpp`, `shared/kotlin/app/absentmotion/model/FeedbackTrail.kt`) was written for
+The Time Slice effect (`shared/cpp/styles.cpp`, `shared/kotlin/app/anter/motion/model/FeedbackTrail.kt`) was written for
 AbsentMotion. It redraws the layer at an earlier or later moment inside each strip or ring instead of reading pixels out of
 a frame buffer, so no code from these projects could be reused; they are named because their behaviour was studied:
 

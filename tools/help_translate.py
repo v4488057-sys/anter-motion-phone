@@ -61,7 +61,7 @@ def labels_in(text, pairs):
 def system(language, glossary):
     name = tr.LANGUAGES[language]
     terms = "; ".join(f"{k} = {v}" for k, v in glossary.items())
-    return (f"You translate the help pages of AbsentMotion, an Android video editing app, from English Markdown into {name}.\n"
+    return (f"You translate the help pages of AnterMotion, an Android video editing app, from English Markdown into {name}.\n"
             "Rules:\n"
             "- Natural, friendly help text for everyday users; short sentences; not literal.\n"
             "- Keep the Markdown structure exactly: the same headings (#), the same number of list items, the same table lines with the same number of cells, "
@@ -69,7 +69,7 @@ def system(language, glossary):
             "- Keep every link target and image path in parentheses exactly as written; translate only the link text and the image alt text.\n"
             "- Keep {{placeholders}} and {placeholders} exactly.\n"
             "- Names of buttons and menus are in **bold**. When the input gives \"ui\" (English label = app label), use exactly the app label.\n"
-            "- Keep product names: AbsentMotion, Alight Motion, CapCut, Android, GitHub, F-Droid.\n"
+            "- Keep product names: AnterMotion, Alight Motion, CapCut, Android, GitHub, F-Droid.\n"
             f"- Use consistent terminology. Glossary: {terms}\n"
             + (f"- {tr.RULES[language]}\n" if language in tr.RULES else "") +
             "- Input: a JSON object with \"en\" (an object of English fields), optional \"ui\" and optional \"problems\" (what was wrong with a previous answer).\n"

@@ -14,7 +14,7 @@ static void throwJava(JNIEnv* env, const char* type, const char* message) {
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_ai_BackgroundRemoval_nativeLoad(JNIEnv* env, jobject, jstring path) {
+Java_app_anter_motion_ai_BackgroundRemoval_nativeLoad(JNIEnv* env, jobject, jstring path) {
 #ifdef AM_DESKTOP
     std::string file = DesktopString(env, path);
 #else
@@ -35,7 +35,7 @@ Java_app_absentmotion_ai_BackgroundRemoval_nativeLoad(JNIEnv* env, jobject, jstr
 }
 
 extern "C" JNIEXPORT jbyteArray JNICALL
-Java_app_absentmotion_ai_BackgroundRemoval_nativeMatte(JNIEnv* env, jobject, jlong handle, jbyteArray rgb, jint width, jint height) {
+Java_app_anter_motion_ai_BackgroundRemoval_nativeMatte(JNIEnv* env, jobject, jlong handle, jbyteArray rgb, jint width, jint height) {
     if (!handle || !rgb || width < 1 || height < 1 || env->GetArrayLength(rgb) != int64_t(width) * height * 3) {
         throwJava(env, "java/lang/IllegalArgumentException", "Background removal needs width x height RGB pixels");
         return nullptr;
@@ -61,6 +61,6 @@ Java_app_absentmotion_ai_BackgroundRemoval_nativeMatte(JNIEnv* env, jobject, jlo
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_ai_BackgroundRemoval_nativeRelease(JNIEnv*, jobject, jlong handle) {
+Java_app_anter_motion_ai_BackgroundRemoval_nativeRelease(JNIEnv*, jobject, jlong handle) {
     delete reinterpret_cast<absent::Model*>(static_cast<intptr_t>(handle));
 }

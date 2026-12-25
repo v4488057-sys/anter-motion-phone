@@ -432,7 +432,7 @@ bool EngineImpl::initVulkan(std::string* error) {
     fSkiaFeatures.addToInstanceExtensions(instanceProps.data(), instanceProps.size(), instanceExts);
 
     VkApplicationInfo app = {VK_STRUCTURE_TYPE_APPLICATION_INFO};
-    app.pApplicationName = "AbsentMotion";
+    app.pApplicationName = "AnterMotion";
     app.pEngineName = "amengine";
     app.apiVersion = fApiVersion;
     VkInstanceCreateInfo ici = {VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO};

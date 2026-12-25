@@ -26,7 +26,7 @@ WORK = ROOT / "build/help-shots"
 FONT = ROOT / "shared/assets/fonts/Roboto/Roboto-Variable.ttf"
 SHOWCASE = ROOT / "tools/effect_showcase.json"
 TEST_MEDIA = ROOT / "testdata/media"
-ACTIVITY = "app.absentmotion.MainActivity"
+ACTIVITY = "app.anter.motion.MainActivity"
 SCREEN = (1080, 2400)
 BOUNDS = re.compile(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]")
 IMAGE_LINE = re.compile(r"^!\[([^\]]*)\]\(img/([a-z0-9-]+)\.webp\)$")
@@ -544,7 +544,7 @@ def photo_record(package, name, path):
 
 def scene_wrap(title, width, height, total, body, fps=30):
     return ('<scene title="%s" width="%d" height="%d" exportWidth="%d" exportHeight="%d" fps="%d" totalTime="%d" bgcolor="#ff000000" '
-            'precompose="dynamicResolution" am="app.absentmotion" amplatform="android">%s</scene>') % (esc(title), width, height, width, height, fps, total, body)
+            'precompose="dynamicResolution" am="app.anter.motion" amplatform="android">%s</scene>') % (esc(title), width, height, width, height, fps, total, body)
 
 
 def photo_layer(ident, label, uri, half, at, start, end, extra=""):
@@ -990,7 +990,7 @@ add a shot:
 def main():
     parser = argparse.ArgumentParser(description="Capture the annotated pictures of the help from an emulator and place them in the pages",
                                      epilog=USAGE, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--package", default=os.environ.get("AM_PACKAGE") or "app.absentmotion.t")
+    parser.add_argument("--package", default=os.environ.get("AM_PACKAGE") or "app.anter.motion.t")
     commands = parser.add_subparsers(dest="command", required=True)
     run = commands.add_parser("run", help="capture shots from the emulator named by ANDROID_SERIAL")
     run.add_argument("--only", help="comma separated shot ids")

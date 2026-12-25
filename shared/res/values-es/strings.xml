@@ -88,7 +88,7 @@
     <string name="export_save_gif">Guardar GIF</string>
     <string name="export_save_image">Guardar imagen</string>
     <string name="export_saving">Guardando…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Mantén AnterMotion abierta y la pantalla encendida hasta que termine la exportación.</string>
+    <string name="keep_anter_open_and_your_screen">Mantén AnterMotion abierta y la pantalla encendida hasta que termine la exportación.</string>
     <string name="gif">GIF</string>
     <string name="export">Exportar</string>
     <string name="also_keep_a_copy_as_a">También guardar una copia como plantilla</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">No se pudo abrir este proyecto</string>
     <string name="restore">Restaurar</string>
     <string name="discard">Descartar</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion se cerró de forma inesperada</string>
+    <string name="app_closed_unexpectedly">AnterMotion se cerró de forma inesperada</string>
     <string name="restore_this_version">¿Restaurar esta versión?</string>
     <string name="no_earlier_versions_yet_a_version">Aún no hay versiones anteriores. Se guarda una versión cada vez que se abre o se cierra el proyecto, y cada dos minutos mientras editas.</string>
     <string name="still_working">Aún trabajando…</string>
@@ -3385,7 +3385,6 @@
     <string name="timing_in">Entrada</string>
     <string name="timing_out">Salida</string>
     <string name="timing_change">Cambio</string>
-    <string name="update_ios_body">Descarga el nuevo .ipa desde absentmotion.com e instálalo de la misma forma que instalaste este. Tus proyectos se conservan.</string>
     <string name="update_open_website">Abrir sitio web</string>
     <string name="fx_bumpmap2_name">Mapa de relieve 2</string>
     <string name="fx_bumpmap2_description">Ilumina la capa con un brillo móvil y una selección de seis texturas de superficie.</string>

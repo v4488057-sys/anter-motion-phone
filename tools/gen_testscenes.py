@@ -89,7 +89,7 @@ def text(id, label, start, end, content, font, size, align, wrap, tf, color="#ff
 
 def scene(title, w, h, fps, total, bg, kids, **extra):
     attrs = {"title": title, "width": w, "height": h, "exportWidth": w, "exportHeight": h, "precompose": "dynamicResolution",
-             "bgcolor": bg, "totalTime": total, "fps": fps, "am": "app.absentmotion", "amplatform": "android",
+             "bgcolor": bg, "totalTime": total, "fps": fps, "am": "app.anter.motion", "amplatform": "android",
              "retime": "freeze", "retimeAdaptFPS": "false"}
     attrs.update(extra)
     return N("scene", attrs, kids)
@@ -161,7 +161,7 @@ def texts():
         return f"googlefonts?name={family}&weight={weight}" + ("&italic=1" if italic else "")
 
     layers = [
-        text(2001, "Title", 0, end, "AbsentMotion", gf("Roboto", 700), 30, "center", 1000, at(200)),
+        text(2001, "Title", 0, end, "AnterMotion", gf("Roboto", 700), 30, "center", 1000, at(200)),
         text(2002, "Gradient", 0, end, "Gradient fill", gf("Pacifico"), 36, "center", 1000, at(450), color=None, fill="gradient",
              kids=[gradient("linear", "#ffff7a00", "#ff00c2ff")]),
         text(2003, "Left", 0, end, "The quick brown fox jumps over the lazy dog.\nPack my box with five dozen liquor jugs.",

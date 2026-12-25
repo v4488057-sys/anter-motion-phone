@@ -13,7 +13,7 @@ ID = re.compile(r"^[a-z][a-z0-9_]*(\.[a-z0-9_]+)+$")
 FLAG = re.compile(r"const val (\w+) = (true|false)")
 GATE = re.compile(r"PlatformFeatures\.(\w+)")
 THROWS = re.compile(r"UnsupportedOperationException|NotImplementedError|\bTODO\(|[Nn]ot available|[Nn]ot supported")
-DESKTOP_PLATFORM = "pc/src/standins/kotlin/app/absentmotion/platform/DesktopPlatform.kt"
+DESKTOP_PLATFORM = "pc/src/standins/kotlin/app/anter/motion/platform/DesktopPlatform.kt"
 ANDROID_KOTLIN = "android/src/main/kotlin"
 SHARED_KOTLIN = "shared/kotlin"
 STANDINS = "pc/src/standins"

@@ -88,7 +88,7 @@
     <string name="export_save_gif">儲存 GIF</string>
     <string name="export_save_image">儲存圖片</string>
     <string name="export_saving">正在儲存…</string>
-    <string name="keep_absentmotion_open_and_your_screen">匯出完成前，請保持AnterMotion開啟並讓螢幕保持亮起。</string>
+    <string name="keep_anter_open_and_your_screen">匯出完成前，請保持AnterMotion開啟並讓螢幕保持亮起。</string>
     <string name="gif">GIF</string>
     <string name="export">匯出</string>
     <string name="also_keep_a_copy_as_a">同時儲存一份範本</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">無法開啟此專案</string>
     <string name="restore">還原</string>
     <string name="discard">捨棄</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion意外關閉</string>
+    <string name="app_closed_unexpectedly">AnterMotion意外關閉</string>
     <string name="restore_this_version">要還原此版本嗎？</string>
     <string name="no_earlier_versions_yet_a_version">尚無先前版本。每次開啟或關閉專案時，以及編輯期間每兩分鐘，都會保留一個版本。</string>
     <string name="still_working">處理中…</string>
@@ -3297,7 +3297,6 @@
     <string name="timing_in">入點</string>
     <string name="timing_out">出點</string>
     <string name="timing_change">變化</string>
-    <string name="update_ios_body">請從 absentmotion.com 下載新的 .ipa，並用安裝目前版本的方式安裝。你的專案會保留。</string>
     <string name="update_open_website">開啟網站</string>
     <string name="fx_bumpmap2_name">凹凸貼圖 2</string>
     <string name="fx_bumpmap2_description">以可移動的高光照亮圖層，並可從六種表面紋理中選擇。</string>

@@ -3,7 +3,7 @@
   "name": "Text Physics",
   "version": 1,
   "versionName": "1.0",
-  "creator": "AbsentMotion",
+  "creator": "AnterMotion",
   "description": "Drops text with gravity onto a floor where it bounces and settles. Makes position and rotation keyframes you can edit.",
   "logo": "logo.svg",
   "api": 2,

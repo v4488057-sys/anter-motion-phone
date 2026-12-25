@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<scene title="Text" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff14161f" totalTime="2999" fps="30" am="app.absentmotion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+<scene title="Text" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff14161f" totalTime="2999" fps="30" am="app.anter.motion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
   <text id="2001" label="Title" startTime="0" endTime="2999" fillType="color" mediaFillMode="fill" size="30.000000" font="googlefonts?name=Roboto&amp;weight=700" wrapWidth="1000" align="center">
     <transform>
       <location value="540.000000,200.000000,0.000000" />
     </transform>
     <fillColor value="#ffffffff" />
-    <content>AbsentMotion</content>
+    <content>AnterMotion</content>
   </text>
   <text id="2002" label="Gradient" startTime="0" endTime="2999" fillType="gradient" mediaFillMode="fill" size="36.000000" font="googlefonts?name=Pacifico&amp;weight=400" wrapWidth="1000" align="center">
     <transform>

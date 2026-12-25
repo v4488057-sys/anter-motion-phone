@@ -1,6 +1,6 @@
 # shared
 
-Code that every AbsentMotion platform runs.
+Code that every AnterMotion platform runs.
 
 - `kotlin/`: the Compose UI, editor, project model, export and audio code.
 - `cpp/`: the C++ engine on Skia.

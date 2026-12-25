@@ -71,7 +71,7 @@
       "macos": "works",
       "windows": "untested",
       "linux": "untested",
-      "note": "Desktop: same entries as the phone (Fill & Color bar, full colour picker, effect colour popup); files come through the desktop file dialog and exports go to Documents or Pictures/AbsentMotion. A .gpl, .ase, .act or .pal file dropped on the window is added to the library and chosen. macOS checked by DeskPaletteDepthTest."
+      "note": "Desktop: same entries as the phone (Fill & Color bar, full colour picker, effect colour popup); files come through the desktop file dialog and exports go to Documents or Pictures/AnterMotion. A .gpl, .ase, .act or .pal file dropped on the window is added to the library and chosen. macOS checked by DeskPaletteDepthTest."
     },
     {
       "id": "tool.border_shadow",
@@ -393,8 +393,8 @@
       "linux": "untested",
       "note": "enabled on desktop (PlatformFeatures.ai is true); Mac tested",
       "files": [
-        "shared/kotlin/app/absentmotion/effects/EffectCatalog.kt",
-        "shared/kotlin/app/absentmotion/ui/editor/effects/EffectBrowser.kt"
+        "shared/kotlin/app/anter/motion/effects/EffectCatalog.kt",
+        "shared/kotlin/app/anter/motion/ui/editor/effects/EffectBrowser.kt"
       ]
     },
     {
@@ -407,7 +407,7 @@
       "linux": "untested",
       "note": "Background, Captions, Reverse, Smooth, Enhance and Noise tiles show on desktop; Mac tested",
       "files": [
-        "shared/kotlin/app/absentmotion/ui/editor/LayerTools.kt"
+        "shared/kotlin/app/anter/motion/ui/editor/LayerTools.kt"
       ]
     },
     {
@@ -528,7 +528,7 @@
       "macos": "works",
       "windows": "untested",
       "linux": "untested",
-      "note": "A layer copied in AbsentMotion is pasted instead while nothing newer was copied (desktop: a private clipboard marker; Android: the clipboard time). Android needs a keyboard (Ctrl+V); not tried on a device"
+      "note": "A layer copied in AnterMotion is pasted instead while nothing newer was copied (desktop: a private clipboard marker; Android: the clipboard time). Android needs a keyboard (Ctrl+V); not tried on a device"
     },
     {
       "id": "menu.parent",
@@ -1648,7 +1648,7 @@
       "macos": "works",
       "windows": "works",
       "linux": "works",
-      "note": "the macOS bundle is codesigned by macos/build.sh; Linux: linux/package.sh makes the .deb (/opt/absentmotion, menu entry, .absproj file type) and an AppImage; both installed or run in clean Ubuntu 24.04 and Debian 12 containers, and the window opened under Xvfb; not tried on a Linux desktop, and the AppImage was run unpacked (no FUSE in Docker) Windows: packageMsi makes a per-user MSI (no administrator prompt) with Start menu and desktop shortcuts and a folder choice; it installs silently with msiexec /qn and the app runs; icudtl.dat ships in app/resources and no FFmpeg file is in the package"
+      "note": "the macOS bundle is codesigned by macos/build.sh; Linux: linux/package.sh makes the .deb (/opt/anter-motion, menu entry, .absproj file type) and an AppImage; both installed or run in clean Ubuntu 24.04 and Debian 12 containers, and the window opened under Xvfb; not tried on a Linux desktop, and the AppImage was run unpacked (no FUSE in Docker) Windows: packageMsi makes a per-user MSI (no administrator prompt) with Start menu and desktop shortcuts and a folder choice; it installs silently with msiexec /qn and the app runs; icudtl.dat ships in app/resources and no FFmpeg file is in the package"
     },
     {
       "id": "plat.menu_bar",
@@ -1720,8 +1720,8 @@
       "linux": "untested",
       "note": "not applicable: desktop exports and decodes through FFamp; the stubs throw if an Android-only path is entered by mistake",
       "standins": [
-        "pc/src/standins/kotlin/app/absentmotion/export/DeskVideoExport.kt",
-        "pc/src/standins/kotlin/app/absentmotion/engine/DeskEngineThread.kt",
+        "pc/src/standins/kotlin/app/anter/motion/export/DeskVideoExport.kt",
+        "pc/src/standins/kotlin/app/anter/motion/engine/DeskEngineThread.kt",
         "pc/src/standins/kotlin/android/media/MediaExtractor.kt",
         "pc/src/standins/kotlin/android/media/MediaMetadataRetriever.kt"
       ]
@@ -1758,205 +1758,205 @@
     }
   ],
   "android_only": {
-    "app/absentmotion/platform/Peripherals.kt": {
+    "app/anter/motion/platform/Peripherals.kt": {
       "desktop": null,
       "feature": "plat.keyboard",
       "reason": "Phones lock to portrait until a keyboard and a mouse are connected; computers always have both and no orientation lock"
     },
-    "app/absentmotion/ImportActivity.kt": {
+    "app/anter/motion/ImportActivity.kt": {
       "desktop": null,
       "feature": "home.open_with",
       "reason": "Android share and VIEW intent entry; desktop imports with File > Import Project and drag and drop"
     },
-    "app/absentmotion/ui/editor/EditorDrop.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/desk/DeskTransfer.kt",
+    "app/anter/motion/ui/editor/EditorDrop.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/desk/DeskTransfer.kt",
       "feature": "dk.drop_browser",
-      "reason": "Android drag and drop from other apps (split screen, DeX) into the editor; computers read drops and the clipboard in DeskTransfer and place them with shared/kotlin/app/absentmotion/ui/editor/DeskDrop.kt"
+      "reason": "Android drag and drop from other apps (split screen, DeX) into the editor; computers read drops and the clipboard in DeskTransfer and place them with shared/kotlin/app/anter/motion/ui/editor/DeskDrop.kt"
     },
-    "app/absentmotion/MainActivity.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/desk/DeskApp.kt",
+    "app/anter/motion/MainActivity.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/desk/DeskApp.kt",
       "reason": "app shell; the desktop shell is DeskApp plus pc/src/main Main.kt (features missing there: home.recovery, home.onboarding, home.tutorial, home.missing_fonts)"
     },
-    "app/absentmotion/audio/AudioEngine.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/audio/DeskAudioEngine.kt",
+    "app/anter/motion/audio/AudioEngine.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/audio/DeskAudioEngine.kt",
       "reason": "AudioTrack engine"
     },
-    "app/absentmotion/audio/PcmDecoder.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/audio/DeskPcmDecoder.kt",
+    "app/anter/motion/audio/PcmDecoder.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/audio/DeskPcmDecoder.kt",
       "reason": "MediaCodec audio decode"
     },
-    "app/absentmotion/engine/PictureLoads.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/engine/DeskEngineThread.kt",
+    "app/anter/motion/engine/PictureLoads.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/engine/DeskEngineThread.kt",
       "reason": "rule for when a picture load clears the pre-rendered frames; the desktop applies the same rule in loadMedia"
     },
-    "app/absentmotion/engine/EngineThread.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/engine/DeskEngineThread.kt",
+    "app/anter/motion/engine/EngineThread.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/engine/DeskEngineThread.kt",
       "reason": "engine thread; stubs listed in fx.datamosh, fx.slowmo_smoothing, tool.model_layer, export.smoothing"
     },
-    "app/absentmotion/platform/AppHaptics.kt": {
+    "app/anter/motion/platform/AppHaptics.kt": {
       "desktop": null,
       "reason": "plays the app's haptics through the vibrator when the system touch vibration is off; desktop computers have no vibrator"
     },
-    "app/absentmotion/platform/SystemBars.kt": {
+    "app/anter/motion/platform/SystemBars.kt": {
       "desktop": null,
       "reason": "sets light or dark icons and scrims on the Android status and navigation bars; a desktop window has no system bars"
     },
-    "app/absentmotion/engine/GpuCheck.kt": {
+    "app/anter/motion/engine/GpuCheck.kt": {
       "desktop": null,
       "reason": "chooses Vulkan or OpenGL on phones and survives driver crashes at start-up; the desktop engine has one GPU back end per system (Metal, Vulkan) with a CPU fallback"
     },
-    "app/absentmotion/engine/VulkanProbe.kt": {
+    "app/anter/motion/engine/VulkanProbe.kt": {
       "desktop": null,
       "reason": "the Compatible build proves Vulkan in a separate process before using it; the desktop picks its GPU back end per system"
     },
-    "app/absentmotion/engine/NativeEngine.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/engine/DeskNativeEngine.kt",
+    "app/anter/motion/engine/NativeEngine.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/engine/DeskNativeEngine.kt",
       "reason": "JNI wrapper"
     },
-    "app/absentmotion/export/AudioExport.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/export/DeskAudioExport.kt",
+    "app/anter/motion/export/AudioExport.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/export/DeskAudioExport.kt",
       "reason": "audio encoders"
     },
-    "app/absentmotion/export/ExportService.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/export/DeskExportRun.kt",
+    "app/anter/motion/export/ExportService.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/export/DeskExportRun.kt",
       "feature": "export.background_service",
       "reason": "foreground service; desktop runs the export in the window"
     },
-    "app/absentmotion/export/ExportStore.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/export/DeskExportStore.kt",
+    "app/anter/motion/export/ExportStore.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/export/DeskExportStore.kt",
       "reason": "MediaStore saving"
     },
-    "app/absentmotion/export/ExportVerify.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/export/DeskExportVerify.kt",
+    "app/anter/motion/export/ExportVerify.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/export/DeskExportVerify.kt",
       "reason": "output check"
     },
-    "app/absentmotion/export/VideoExport.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/export/DeskVideoExport.kt",
+    "app/anter/motion/export/VideoExport.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/export/DeskVideoExport.kt",
       "reason": "MediaCodec video export"
     },
-    "app/absentmotion/ffamp/Ffamp.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/media/FfampEngine.kt",
+    "app/anter/motion/ffamp/Ffamp.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/media/FfampEngine.kt",
       "reason": "FFamp media reader over JNI (libamffamp.so), chosen in Settings > Playback > Media reader"
     },
-    "app/absentmotion/fonts/TextLayout.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/fonts/DeskTextLayout.kt",
+    "app/anter/motion/fonts/TextLayout.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/fonts/DeskTextLayout.kt",
       "reason": "text measuring"
     },
-    "app/absentmotion/i18n/AppLanguage.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/i18n/I18n.kt",
+    "app/anter/motion/i18n/AppLanguage.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/i18n/I18n.kt",
       "reason": "language list"
     },
-    "app/absentmotion/i18n/UiText.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/i18n/I18n.kt",
+    "app/anter/motion/i18n/UiText.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/i18n/I18n.kt",
       "reason": "UiText"
     },
-    "app/absentmotion/media/VideoLibrary.kt": {
-      "desktop": "pc/src/main/kotlin/app/absentmotion/pc/engine/VideoSource.kt",
+    "app/anter/motion/media/VideoLibrary.kt": {
+      "desktop": "pc/src/main/kotlin/app/anter/motion/pc/engine/VideoSource.kt",
       "feature": "fx.slowmo_smoothing",
       "reason": "MediaCodec video decode, proxies, smoothing and datamosh frames"
     },
-    "app/absentmotion/platform/AndroidPlatform.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/platform/DesktopPlatform.kt",
+    "app/anter/motion/platform/AndroidPlatform.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/platform/DesktopPlatform.kt",
       "reason": "the platform seam"
     },
-    "app/absentmotion/platform/OldAndroid.kt": {
+    "app/anter/motion/platform/OldAndroid.kt": {
       "desktop": null,
       "reason": "workarounds for old Android versions"
     },
-    "app/absentmotion/platform/StorageAccess.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/platform/DesktopPlatform.kt",
+    "app/anter/motion/platform/StorageAccess.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/platform/DesktopPlatform.kt",
       "reason": "storage permission prompt; always granted on desktop"
     },
-    "app/absentmotion/ui/camera/CameraScreen.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/camera/DeskCamera.kt",
+    "app/anter/motion/ui/camera/CameraScreen.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/camera/DeskCamera.kt",
       "feature": "add.device_camera",
       "reason": "CameraX capture"
     },
-    "app/absentmotion/ui/editor/panels/EffectRuler.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/editor/panels/DeskEffectRuler.kt",
+    "app/anter/motion/ui/editor/panels/EffectRuler.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/editor/panels/DeskEffectRuler.kt",
       "reason": "touch ruler with haptics"
     },
-    "app/absentmotion/ui/home/HelpScreen.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeskHelpPage.kt",
+    "app/anter/motion/ui/home/HelpScreen.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeskHelpPage.kt",
       "reason": "WebView help"
     },
-    "app/absentmotion/ui/home/UnsupportedPhone.kt": {
+    "app/anter/motion/ui/home/UnsupportedPhone.kt": {
       "desktop": null,
       "reason": "screen for phones whose GPU cannot run the engine"
     },
-    "app/absentmotion/ui/home/UpdateDialog.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeskUpdater.kt",
+    "app/anter/motion/ui/home/UpdateDialog.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeskUpdater.kt",
       "feature": "home.updates",
       "reason": "update prompt"
     },
-    "app/absentmotion/ui/home/UpdateVerify.kt": {
+    "app/anter/motion/ui/home/UpdateVerify.kt": {
       "desktop": null,
       "feature": "home.updates",
       "reason": "APK signature check; the desktop only opens the release page"
     },
-    "app/absentmotion/ui/home/UpdatedReceiver.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeskUpdateInstall.kt",
+    "app/anter/motion/ui/home/UpdatedReceiver.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeskUpdateInstall.kt",
       "feature": "home.updates",
       "reason": "notification that opens the app after Android replaced it; the desktop helper starts the app again itself"
     },
-    "app/absentmotion/SharedMedia.kt": {
+    "app/anter/motion/SharedMedia.kt": {
       "desktop": null,
       "feature": "home.open_with",
       "reason": "Android share sheet for videos, pictures and sounds; desktop adds media by drag and drop and File > Import"
     },
-    "app/absentmotion/platform/LinkedMediaTrees.kt": {
-      "desktop": "shared/kotlin/app/absentmotion/ui/editor/desk/DeskLibrary.kt",
+    "app/anter/motion/platform/LinkedMediaTrees.kt": {
+      "desktop": "shared/kotlin/app/anter/motion/ui/editor/desk/DeskLibrary.kt",
       "feature": "add.media",
       "reason": "Android drive and folder links through the system folder picker; desktop links folders directly"
     },
-    "app/absentmotion/ui/home/UpdateService.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeskUpdater.kt",
+    "app/anter/motion/ui/home/UpdateService.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeskUpdater.kt",
       "feature": "home.updates",
       "reason": "foreground service so the APK download keeps going in the background; desktop downloads inside the window"
     },
-    "app/absentmotion/ui/home/Updater.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeskUpdater.kt",
+    "app/anter/motion/ui/home/Updater.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeskUpdater.kt",
       "feature": "home.updates",
       "reason": "in-app APK install"
     },
-    "app/absentmotion/ui/tutorial/Grip.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/tutorial/DeskGrip.kt",
+    "app/anter/motion/ui/tutorial/Grip.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/tutorial/DeskGrip.kt",
       "feature": "home.tutorial",
       "reason": "touch grip detector of the tutorial"
     },
-    "app/absentmotion/desk/ShortcutPlatform.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/desk/ShortcutPlatform.kt",
+    "app/anter/motion/desk/ShortcutPlatform.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/desk/ShortcutPlatform.kt",
       "reason": "where shortcuts are saved, the command key and key names on Android; the desktop file does the same for the computer app"
     },
-    "app/absentmotion/platform/DeskDetect.kt": {
+    "app/anter/motion/platform/DeskDetect.kt": {
       "desktop": null,
       "reason": "turns the computer layout on in Samsung DeX; the desktop app always uses the computer layout"
     },
-    "app/absentmotion/platform/DeskKeys.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/desk/DeskApp.kt",
+    "app/anter/motion/platform/DeskKeys.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/desk/DeskApp.kt",
       "reason": "keyboard shortcuts while the phone shows the computer layout in Samsung DeX; the desktop app handles its shortcuts in its own window"
     },
-    "app/absentmotion/ui/home/DeviceSendPlatform.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/DeviceSendPlatform.kt",
+    "app/anter/motion/ui/home/DeviceSendPlatform.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/DeviceSendPlatform.kt",
       "reason": "Send between devices platform parts (device and Wi-Fi name, permissions, QR scanner, Wi-Fi lock); the desktop file has the same functions"
     },
-    "app/absentmotion/ui/home/ProjectQrPicture.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/ProjectQrPicture.kt",
+    "app/anter/motion/ui/home/ProjectQrPicture.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/ProjectQrPicture.kt",
       "reason": "QR codes from pictures: Android Gallery and Files pickers; the desktop picks picture files"
     },
-    "app/absentmotion/export/AvcExportCrop.kt": {
+    "app/anter/motion/export/AvcExportCrop.kt": {
       "desktop": null,
       "reason": "Android MediaCodec H.264 encoders that need sizes in 16-pixel steps; the desktop encoders take any even size"
     },
-    "app/absentmotion/platform/AudioCapture.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/platform/AudioCapture.kt",
+    "app/anter/motion/platform/AudioCapture.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/platform/AudioCapture.kt",
       "reason": "voice recording: MediaRecorder on Android, the desktop stand-in records with the computer's microphone"
     },
-    "app/absentmotion/ui/home/HomeFileDrop.kt": {
-      "desktop": "pc/src/standins/kotlin/app/absentmotion/ui/home/HomeFileDrop.kt",
+    "app/anter/motion/ui/home/HomeFileDrop.kt": {
+      "desktop": "pc/src/standins/kotlin/app/anter/motion/ui/home/HomeFileDrop.kt",
       "reason": "files dropped on Home: Android drag and drop (DeX, tablets) here, window drops on the desktop"
     },
-    "app/absentmotion/library/StallWatch.kt": {
+    "app/anter/motion/library/StallWatch.kt": {
       "desktop": null,
       "feature": "home.crash_logs",
       "reason": "Android keeps no ANR trace on some phones, so a watchdog saves where the screen was stuck for the next ANR entry; computers have no ANR reports"

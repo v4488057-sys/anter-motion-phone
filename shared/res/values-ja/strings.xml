@@ -88,7 +88,7 @@
     <string name="export_save_gif">GIFを保存</string>
     <string name="export_save_image">画像を保存</string>
     <string name="export_saving">保存中…</string>
-    <string name="keep_absentmotion_open_and_your_screen">書き出しが完了するまで、AnterMotionを開いたまま画面をオンにしてください。</string>
+    <string name="keep_anter_open_and_your_screen">書き出しが完了するまで、AnterMotionを開いたまま画面をオンにしてください。</string>
     <string name="gif">GIF</string>
     <string name="export">書き出し</string>
     <string name="also_keep_a_copy_as_a">テンプレートとしてコピーも保存</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">このプロジェクトを開けませんでした</string>
     <string name="restore">復元</string>
     <string name="discard">破棄</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotionが予期せず終了しました</string>
+    <string name="app_closed_unexpectedly">AnterMotionが予期せず終了しました</string>
     <string name="restore_this_version">このバージョンを復元しますか？</string>
     <string name="no_earlier_versions_yet_a_version">以前のバージョンはまだありません。プロジェクトを開くたび、閉じるたび、および編集中は2分ごとにバージョンが保存されます。</string>
     <string name="still_working">処理中…</string>
@@ -3297,7 +3297,6 @@
     <string name="timing_in">イン</string>
     <string name="timing_out">アウト</string>
     <string name="timing_change">変化</string>
-    <string name="update_ios_body">absentmotion.comから新しい.ipaをダウンロードし、今回と同じ方法でインストールしてください。プロジェクトはそのまま残ります。</string>
     <string name="update_open_website">ウェブサイトを開く</string>
     <string name="fx_bumpmap2_name">バンプマップ2</string>
     <string name="fx_bumpmap2_description">移動できるハイライトと6種類の表面テクスチャーから選んで、レイヤーに光を当てます。</string>

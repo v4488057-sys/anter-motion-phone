@@ -240,7 +240,7 @@
   }
  },
  "tanryurgbmoblur.xml": {
-  "drop": "uses the layer's own motion (acVelocity), which AbsentMotion does not give effects"
+  "drop": "uses the layer's own motion (acVelocity), which AnterMotion does not give effects"
  },
  "tanryurockfield.xml": {
   "note": "its six pictures stored at 3/4 size with 256 colours so the effect fits in 500 KB",

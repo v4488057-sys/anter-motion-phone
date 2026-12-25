@@ -3,7 +3,7 @@
   "name": "Haptics Demo",
   "version": 1,
   "versionName": "1.0",
-  "creator": "AbsentMotion",
+  "creator": "AnterMotion",
   "description": "Plays the vibrations a tool can use: tick, click, heavy and double. Follows the vibration setting.",
   "logo": "logo.svg",
   "api": 2,

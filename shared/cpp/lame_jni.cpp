@@ -4,7 +4,7 @@
 
 #include "lame.h"
 
-#define JNI_FN(name) Java_app_absentmotion_export_Mp3Encoder_##name
+#define JNI_FN(name) Java_app_anter_motion_export_Mp3Encoder_##name
 
 namespace {
 lame_global_flags* lameOf(jlong handle) { return reinterpret_cast<lame_global_flags*>(handle); }

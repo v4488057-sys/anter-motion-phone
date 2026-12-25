@@ -18,7 +18,7 @@
 
 ---------------  S U M M A R Y ------------
 
-Command Line: -Djpackage.app-version=5.3.2 -Dcompose.application.resources.dir=C:\Users\Someone\AppData\Local\AbsentMotion\app\resources -Dcompose.application.configure.swing.globals=true -XX:+UseZGC -XX:+ZGenerational -XX:MaxRAMPercentage=60 -Dapple.awt.application.name=AbsentMotion -XX:SharedArchiveFile=C:\Users\Someone\AppData\Local\AbsentMotion\app/app-6b08256f.jsa -XX:+AutoCreateSharedArchive -Dam.cdsArchive=C:\Users\Someone\AppData\Local\AbsentMotion\app/app-6b08256f.jsa -Dskiko.library.path=C:\Users\Someone\AppData\Local\AbsentMotion\app -Djpackage.app-path=C:\Users\Someone\AppData\Local\AbsentMotion\AbsentMotion.exe app.absentmotion.pc.MainKt
+Command Line: -Djpackage.app-version=5.3.2 -Dcompose.application.resources.dir=C:\Users\Someone\AppData\Local\AnterMotion\app\resources -Dcompose.application.configure.swing.globals=true -XX:+UseZGC -XX:+ZGenerational -XX:MaxRAMPercentage=60 -Dapple.awt.application.name=AnterMotion -XX:SharedArchiveFile=C:\Users\Someone\AppData\Local\AnterMotion\app/app-6b08256f.jsa -XX:+AutoCreateSharedArchive -Dam.cdsArchive=C:\Users\Someone\AppData\Local\AnterMotion\app/app-6b08256f.jsa -Dskiko.library.path=C:\Users\Someone\AppData\Local\AnterMotion\app -Djpackage.app-path=C:\Users\Someone\AppData\Local\AnterMotion\AnterMotion.exe app.anter.motion.pc.MainKt
 
 Host: 13th Gen Intel(R) Core(TM) i7-13620H, 16 cores, 15G,  Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
 Time: Fri Nov 27 14:34:57 2026 SE Asia Standard Time elapsed time: 3.141239 seconds (0d 0h 0m 3s)
@@ -32,12 +32,12 @@ Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
 C  0x00007ffdee0832fd
 
 Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
-j  app.absentmotion.pc.engine.DesktopNative.create()J+0
-j  app.absentmotion.engine.NativeEngine.<init>(Lapp/absentmotion/engine/NativeEngine$Backend;)V+14
-j  app.absentmotion.engine.NativeEngine.<init>(Lapp/absentmotion/engine/NativeEngine$Backend;ILkotlin/jvm/internal/DefaultConstructorMarker;)V+12
-j  app.absentmotion.engine.EngineThread.engine()Lapp/absentmotion/engine/NativeEngine;+49
-j  app.absentmotion.engine.EngineThread.access$engine(Lapp/absentmotion/engine/EngineThread;)Lapp/absentmotion/engine/NativeEngine;+1
-j  app.absentmotion.engine.EngineThread$startProblem$2$1$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;+61
+j  app.anter.motion.pc.engine.DesktopNative.create()J+0
+j  app.anter.motion.engine.NativeEngine.<init>(Lapp/anter/motion/engine/NativeEngine$Backend;)V+14
+j  app.anter.motion.engine.NativeEngine.<init>(Lapp/anter/motion/engine/NativeEngine$Backend;ILkotlin/jvm/internal/DefaultConstructorMarker;)V+12
+j  app.anter.motion.engine.EngineThread.engine()Lapp/anter/motion/engine/NativeEngine;+49
+j  app.anter.motion.engine.EngineThread.access$engine(Lapp/anter/motion/engine/EngineThread;)Lapp/anter/motion/engine/NativeEngine;+1
+j  app.anter.motion.engine.EngineThread$startProblem$2$1$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;+61
 J 4307 c1 kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(Ljava/lang/Object;)V (124 bytes) @ 0x0000021545b691e4 [0x0000021545b68dc0+0x0000000000000424]
 J 4322 c1 kotlinx.coroutines.DispatchedTask.run()V (400 bytes) @ 0x0000021545b75b04 [0x0000021545b74500+0x0000000000001604]
 j  java.util.concurrent.ThreadPoolExecutor.runWorker(Ljava/util/concurrent/ThreadPoolExecutor$Worker;)V+92 java.base@21.0.11
@@ -53,7 +53,7 @@ siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x000000000000
 ---------------  P R O C E S S  ---------------
 
 Dynamic libraries:
-0x00007ff7335f0000 - 0x00007ff733664000 	C:\Users\Someone\AppData\Local\AbsentMotion\AbsentMotion.exe
+0x00007ff7335f0000 - 0x00007ff733664000 	C:\Users\Someone\AppData\Local\AnterMotion\AnterMotion.exe
 0x00007ffe24110000 - 0x00007ffe24308000 	C:\Windows\SYSTEM32\ntdll.dll
 0x00007ffe24000000 - 0x00007ffe240c2000 	C:\Windows\System32\KERNEL32.DLL
 0x00007ffe21c10000 - 0x00007ffe21f06000 	C:\Windows\System32\KERNELBASE.dll
@@ -69,12 +69,12 @@ Dynamic libraries:
 0x00007ffe23e70000 - 0x00007ffe23f0e000 	C:\Windows\System32\msvcrt.dll
 0x00007ffe22d00000 - 0x00007ffe23054000 	C:\Windows\System32\combase.dll
 0x00007ffe23b50000 - 0x00007ffe23c70000 	C:\Windows\System32\RPCRT4.dll
-0x00007ffe09830000 - 0x00007ffe09848000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\jli.dll
-0x00007ffe097c0000 - 0x00007ffe097de000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\VCRUNTIME140.dll
+0x00007ffe09830000 - 0x00007ffe09848000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\jli.dll
+0x00007ffe097c0000 - 0x00007ffe097de000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\VCRUNTIME140.dll
 0x00007ffe11bc0000 - 0x00007ffe11e5b000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256\COMCTL32.dll
-0x00007ffe17840000 - 0x00007ffe1784c000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\vcruntime140_1.dll
-0x00007ffde8ba0000 - 0x00007ffde8c29000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\msvcp140.dll
-0x00007ffdc72b0000 - 0x00007ffdc807e000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\server\jvm.dll
+0x00007ffe17840000 - 0x00007ffe1784c000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\vcruntime140_1.dll
+0x00007ffde8ba0000 - 0x00007ffde8c29000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\msvcp140.dll
+0x00007ffdc72b0000 - 0x00007ffdc807e000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\server\jvm.dll
 0x00007ffe229b0000 - 0x00007ffe22a61000 	C:\Windows\System32\ADVAPI32.dll
 0x00007ffe23060000 - 0x00007ffe230ff000 	C:\Windows\System32\sechost.dll
 0x00007ffe22100000 - 0x00007ffe22127000 	C:\Windows\System32\bcrypt.dll
@@ -84,24 +84,24 @@ Dynamic libraries:
 0x00007ffe155b0000 - 0x00007ffe155d7000 	C:\Windows\SYSTEM32\WINMM.dll
 0x00007ffe20ba0000 - 0x00007ffe20bb2000 	C:\Windows\SYSTEM32\UMPDC.dll
 0x00007ffe1ffb0000 - 0x00007ffe1ffc2000 	C:\Windows\SYSTEM32\kernel.appcore.dll
-0x00007ffe177a0000 - 0x00007ffe177aa000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\jimage.dll
+0x00007ffe177a0000 - 0x00007ffe177aa000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\jimage.dll
 0x00007ffe1f330000 - 0x00007ffe1f531000 	C:\Windows\SYSTEM32\DBGHELP.DLL
 0x00007ffe14700000 - 0x00007ffe14734000 	C:\Windows\SYSTEM32\dbgcore.DLL
 0x00007ffe22070000 - 0x00007ffe220f2000 	C:\Windows\System32\bcryptPrimitives.dll
-0x00007ffdf96f0000 - 0x00007ffdf9711000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\java.dll
+0x00007ffdf96f0000 - 0x00007ffdf9711000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\java.dll
 0x00007ffe1f540000 - 0x00007ffe1fce5000 	C:\Windows\SYSTEM32\windows.storage.dll
 0x00007ffe211d0000 - 0x00007ffe211fb000 	C:\Windows\SYSTEM32\Wldp.dll
 0x00007ffe23da0000 - 0x00007ffe23e6d000 	C:\Windows\System32\OLEAUT32.dll
 0x00007ffe23c70000 - 0x00007ffe23ccb000 	C:\Windows\System32\shlwapi.dll
 0x00007ffe216d0000 - 0x00007ffe216f4000 	C:\Windows\SYSTEM32\profapi.dll
-0x00007ffe06230000 - 0x00007ffe06241000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\net.dll
+0x00007ffe06230000 - 0x00007ffe06241000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\net.dll
 0x00007ffe1a850000 - 0x00007ffe1a95a000 	C:\Windows\SYSTEM32\WINHTTP.dll
 0x00007ffe20f30000 - 0x00007ffe20f9a000 	C:\Windows\system32\mswsock.dll
-0x00007ffe05f60000 - 0x00007ffe05f76000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\nio.dll
-0x00007ffdfd750000 - 0x00007ffdfd768000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\zip.dll
-0x00007ffdc7110000 - 0x00007ffdc72ae000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\awt.dll
+0x00007ffe05f60000 - 0x00007ffe05f76000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\nio.dll
+0x00007ffdfd750000 - 0x00007ffdfd768000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\zip.dll
+0x00007ffdc7110000 - 0x00007ffdc72ae000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\awt.dll
 0x00007ffdfb3d0000 - 0x00007ffdfb436000 	C:\Windows\SYSTEM32\OLEACC.dll
-0x00007ffde8b20000 - 0x00007ffde8b64000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\nvdaControllerClient64.dll
+0x00007ffde8b20000 - 0x00007ffde8b64000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\nvdaControllerClient64.dll
 0x00007ffe1e360000 - 0x00007ffe1e38e000 	C:\Windows\SYSTEM32\dwmapi.dll
 0x00007ffe17dc0000 - 0x00007ffe17e54000 	C:\Windows\SYSTEM32\apphelp.dll
 0x00007ffe1b7c0000 - 0x00007ffe1b85e000 	C:\Windows\system32\uxtheme.dll
@@ -115,13 +115,13 @@ Dynamic libraries:
 0x00007ffe207e0000 - 0x00007ffe20818000 	C:\Windows\system32\rsaenh.dll
 0x00007ffe21650000 - 0x00007ffe2167e000 	C:\Windows\SYSTEM32\USERENV.dll
 0x00007ffe21120000 - 0x00007ffe2112c000 	C:\Windows\SYSTEM32\CRYPTBASE.dll
-0x00007ffd9eaa0000 - 0x00007ffd9f7f3000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\skiko-windows-x64.dll
+0x00007ffd9eaa0000 - 0x00007ffd9f7f3000 	C:\Users\Someone\AppData\Local\AnterMotion\app\skiko-windows-x64.dll
 0x00007ffe1b2c0000 - 0x00007ffe1b3b4000 	C:\Windows\SYSTEM32\PROPSYS.dll
 0x00007ffde5730000 - 0x00007ffde5858000 	C:\Windows\system32\opengl32.dll
 0x00007ffde5700000 - 0x00007ffde572c000 	C:\Windows\SYSTEM32\GLU32.dll
-0x00007ffe143f0000 - 0x00007ffe143f9000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\prefs.dll
-0x00007ffdda930000 - 0x00007ffdda9bb000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\freetype.dll
-0x00007ffdc8310000 - 0x00007ffdc840c000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\fontmanager.dll
+0x00007ffe143f0000 - 0x00007ffe143f9000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\prefs.dll
+0x00007ffdda930000 - 0x00007ffdda9bb000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\freetype.dll
+0x00007ffdc8310000 - 0x00007ffdc840c000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\fontmanager.dll
 0x00007ffe1efa0000 - 0x00007ffe1f21f000 	C:\Windows\SYSTEM32\dwrite.dll
 0x00007ffe11260000 - 0x00007ffe11408000 	C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6575_none_91a5b0e8cc86d582\gdiplus.dll
 0x00007ffe22900000 - 0x00007ffe229a9000 	C:\Windows\System32\clbcatq.dll
@@ -131,7 +131,7 @@ Dynamic libraries:
 0x00007ffe1fcf0000 - 0x00007ffe1ff54000 	C:\Windows\system32\d3d11.dll
 0x00007ffe20020000 - 0x00007ffe20116000 	C:\Windows\system32\dxgi.dll
 0x00007ffe18340000 - 0x00007ffe18543000 	C:\Windows\system32\twinapi.appcore.dll
-0x00007ffe10d80000 - 0x00007ffe10d87000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\jawt.dll
+0x00007ffe10d80000 - 0x00007ffe10d87000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\jawt.dll
 0x00007ffddf3d0000 - 0x00007ffddf3f5000 	C:\Windows\SYSTEM32\D3D12.dll
 0x00007ffe06390000 - 0x00007ffe0655d000 	C:\Windows\SYSTEM32\D3D12Core.dll
 0x00007ffe0e0e0000 - 0x00007ffe0e11b000 	C:\Windows\SYSTEM32\dxcore.dll
@@ -150,21 +150,21 @@ Dynamic libraries:
 0x00007ffdd5e70000 - 0x00007ffdd6c96000 	C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_8db060cc54b40826\igddxvacommon64.dll
 0x00007ffdd4850000 - 0x00007ffdd5e70000 	C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_8db060cc54b40826\media_bin_64.dll
 0x00007ffde5190000 - 0x00007ffde51b8000 	C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_8db060cc54b40826\igdinfo64.dll
-0x00007ffe0caa0000 - 0x00007ffe0cab0000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\verify.dll
-0x00007ffdaa180000 - 0x00007ffdaa579000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\avutil-61.dll
-0x00007ffdc7010000 - 0x00007ffdc7103000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\swresample-7.dll
-0x00007ffda9ef0000 - 0x00007ffdaa178000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\swscale-10.dll
-0x00007ffd69e60000 - 0x00007ffd71b0b000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\avcodec-63.dll
+0x00007ffe0caa0000 - 0x00007ffe0cab0000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\verify.dll
+0x00007ffdaa180000 - 0x00007ffdaa579000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\avutil-61.dll
+0x00007ffdc7010000 - 0x00007ffdc7103000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\swresample-7.dll
+0x00007ffda9ef0000 - 0x00007ffdaa178000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\swscale-10.dll
+0x00007ffd69e60000 - 0x00007ffd71b0b000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\avcodec-63.dll
 0x00007ffe20c00000 - 0x00007ffe20cca000 	C:\Windows\SYSTEM32\DNSAPI.dll
 0x00007ffe1e9e0000 - 0x00007ffe1efa0000 	C:\Windows\SYSTEM32\d2d1.dll
 0x00007ffe14ab0000 - 0x00007ffe14ab7000 	C:\Windows\SYSTEM32\MSIMG32.dll
 0x00007ffe158e0000 - 0x00007ffe158f9000 	C:\Windows\SYSTEM32\USP10.dll
-0x00007ffd9b960000 - 0x00007ffd9cd24000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\avformat-63.dll
+0x00007ffd9b960000 - 0x00007ffd9cd24000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\avformat-63.dll
 0x00007ffe03170000 - 0x00007ffe0317c000 	C:\Windows\SYSTEM32\Secur32.dll
 0x00007ffe21240000 - 0x00007ffe21267000 	C:\Windows\SYSTEM32\ncrypt.dll
 0x00007ffe21680000 - 0x00007ffe216b2000 	C:\Windows\SYSTEM32\SSPICLI.DLL
 0x00007ffe21200000 - 0x00007ffe2123b000 	C:\Windows\SYSTEM32\NTASN1.dll
-0x00007ffd67480000 - 0x00007ffd69e5c000 	C:\Users\Someone\AppData\Local\AbsentMotion\app\resources\amdesktop.dll
+0x00007ffd67480000 - 0x00007ffd69e5c000 	C:\Users\Someone\AppData\Local\AnterMotion\app\resources\amdesktop.dll
 0x00007ffe166e0000 - 0x00007ffe16b3d000 	C:\Windows\SYSTEM32\d3dcompiler_47.dll
 0x00007ffdfa2c0000 - 0x00007ffdfa518000 	C:\Windows\system32\explorerframe.dll
 0x00007ffe0e120000 - 0x00007ffe0e219000 	C:\Windows\SYSTEM32\textinputframework.dll
@@ -174,16 +174,16 @@ Dynamic libraries:
 0x00007ffe1aac0000 - 0x00007ffe1ac17000 	C:\Windows\SYSTEM32\wintypes.dll
 0x00007ffe1a580000 - 0x00007ffe1a58a000 	C:\Windows\System32\rasadhlp.dll
 0x00007ffe198a0000 - 0x00007ffe19920000 	C:\Windows\System32\fwpuclnt.dll
-0x00007ffdfd350000 - 0x00007ffdfd362000 	C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\jsound.dll
+0x00007ffdfd350000 - 0x00007ffdfd362000 	C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\jsound.dll
 0x00007ffe19310000 - 0x00007ffe193ac000 	C:\Windows\SYSTEM32\DSOUND.dll
 0x00007ffde6260000 - 0x00007ffde6286000 	C:\Windows\SYSTEM32\winmmbase.dll
 0x00007ffe150c0000 - 0x00007ffe15145000 	C:\Windows\System32\MMDevApi.dll
 0x00007ffe21530000 - 0x00007ffe21563000 	C:\Windows\System32\DEVOBJ.dll
 0x00007ffd9e6e0000 - 0x00007ffd9e882000 	C:\Windows\SYSTEM32\vulkan-1.dll
 0x00007ffe14d70000 - 0x00007ffe14d81000 	C:\Windows\SYSTEM32\windows.staterepositorycore.dll
-symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\Someone\AppData\Local\AbsentMotion;C:\Windows\SYSTEM32;C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256;C:\Users\Someone\AppData\Local\AbsentMotion\runtime\bin\server;C:\Users\Someone\AppData\Local\AbsentMotion\app;C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6575_none_91a5b0e8cc86d582;C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_8db060cc54b40826;C:\Users\Someone\AppData\Local\AbsentMotion\app\resources;C:\Windows\System32\DriverStore\FileRepository\nvmii.inf_amd64_a55e7dc894061997;C:\Users\Someone\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134402266637720720;C:\Program Files\TikTok LIVE Studio\1.38.0\resources\app\electron\sdk\lib\MediaSDK_V2\plugins;C:\Program Files (x86)\Bandicam;C:\ProgramData\obs-studio-hook
-jvm_args: -Djpackage.app-version=5.3.2 -Dcompose.application.resources.dir=C:\Users\Someone\AppData\Local\AbsentMotion\app\resources -Dcompose.application.configure.swing.globals=true -XX:+UseZGC -XX:+ZGenerational -XX:MaxRAMPercentage=60 -Dapple.awt.application.name=AbsentMotion -XX:SharedArchiveFile=C:\Users\Someone\AppData\Local\AbsentMotion\app/app-6b08256f.jsa -XX:+AutoCreateSharedArchive -Dam.cdsArchive=C:\Users\Someone\AppData\Local\AbsentMotion\app/app-6b08256f.jsa -Dskiko.library.path=C:\Users\Someone\AppData\Local\AbsentMotion\app -Djpackage.app-path=C:\Users\Someone\AppData\Local\AbsentMotion\AbsentMotion.exe 
-java_command: app.absentmotion.pc.MainKt
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\Someone\AppData\Local\AnterMotion;C:\Windows\SYSTEM32;C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.6456_none_60b8a6cb71f64256;C:\Users\Someone\AppData\Local\AnterMotion\runtime\bin\server;C:\Users\Someone\AppData\Local\AnterMotion\app;C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6575_none_91a5b0e8cc86d582;C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_8db060cc54b40826;C:\Users\Someone\AppData\Local\AnterMotion\app\resources;C:\Windows\System32\DriverStore\FileRepository\nvmii.inf_amd64_a55e7dc894061997;C:\Users\Someone\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134402266637720720;C:\Program Files\TikTok LIVE Studio\1.38.0\resources\app\electron\sdk\lib\MediaSDK_V2\plugins;C:\Program Files (x86)\Bandicam;C:\ProgramData\obs-studio-hook
+jvm_args: -Djpackage.app-version=5.3.2 -Dcompose.application.resources.dir=C:\Users\Someone\AppData\Local\AnterMotion\app\resources -Dcompose.application.configure.swing.globals=true -XX:+UseZGC -XX:+ZGenerational -XX:MaxRAMPercentage=60 -Dapple.awt.application.name=AnterMotion -XX:SharedArchiveFile=C:\Users\Someone\AppData\Local\AnterMotion\app/app-6b08256f.jsa -XX:+AutoCreateSharedArchive -Dam.cdsArchive=C:\Users\Someone\AppData\Local\AnterMotion\app/app-6b08256f.jsa -Dskiko.library.path=C:\Users\Someone\AppData\Local\AnterMotion\app -Djpackage.app-path=C:\Users\Someone\AppData\Local\AnterMotion\AnterMotion.exe 
+java_command: app.anter.motion.pc.MainKt
 
 ---------------  S Y S T E M  ---------------
 

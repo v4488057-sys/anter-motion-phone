@@ -88,7 +88,7 @@
     <string name="export_save_gif">Zapisz GIF</string>
     <string name="export_save_image">Zapisz obraz</string>
     <string name="export_saving">Zapisywanie…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Nie zamykaj AnterMotion ani nie wyłączaj ekranu do zakończenia eksportu.</string>
+    <string name="keep_anter_open_and_your_screen">Nie zamykaj AnterMotion ani nie wyłączaj ekranu do zakończenia eksportu.</string>
     <string name="gif">GIF</string>
     <string name="export">Eksportuj</string>
     <string name="also_keep_a_copy_as_a">Zapisz też kopię jako szablon</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Nie udało się otworzyć projektu</string>
     <string name="restore">Przywróć</string>
     <string name="discard">Odrzuć</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion został nieoczekiwanie zamknięty</string>
+    <string name="app_closed_unexpectedly">AnterMotion został nieoczekiwanie zamknięty</string>
     <string name="restore_this_version">Przywrócić tę wersję?</string>
     <string name="no_earlier_versions_yet_a_version">Brak wcześniejszych wersji. Wersja jest zapisywana przy każdym otwarciu i zamknięciu projektu oraz co dwie minuty podczas edycji.</string>
     <string name="still_working">Nadal pracujemy…</string>
@@ -3429,7 +3429,6 @@
     <string name="timing_in">Wejście</string>
     <string name="timing_out">Wyjście</string>
     <string name="timing_change">Zmiana</string>
-    <string name="update_ios_body">Pobierz nowy plik .ipa ze strony absentmotion.com i zainstaluj go tak samo, jak zainstalowałeś tę wersję. Twoje projekty zostaną.</string>
     <string name="update_open_website">Otwórz stronę</string>
     <string name="fx_bumpmap2_name">Mapa wypukłości 2</string>
     <string name="fx_bumpmap2_description">Oświetla warstwę ruchomym błyskiem i wyborem sześciu tekstur powierzchni.</string>

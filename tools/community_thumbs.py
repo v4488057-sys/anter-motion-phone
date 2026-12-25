@@ -52,7 +52,7 @@ def main():
     args.add_argument("--frames", type=Path, required=True, help="folder for the rendered frames, outside the repository")
     opts = args.parse_args()
     photos(opts.frames / "photos")
-    subprocess.run(["./gradlew", "test", "--tests", "app.absentmotion.pc.CommunityEffectThumbsTest", "-q", f"-PeffectThumbs={opts.effects.resolve()}",
+    subprocess.run(["./gradlew", "test", "--tests", "app.anter.motion.pc.CommunityEffectThumbsTest", "-q", f"-PeffectThumbs={opts.effects.resolve()}",
                     f"-PeffectThumbsOut={opts.frames.resolve()}", f"-PeffectPhotos={(opts.frames / 'photos').resolve()}"], cwd=ROOT / "pc", check=True)
     write(opts.frames, opts.out)
 

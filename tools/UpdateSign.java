@@ -13,7 +13,7 @@ import java.util.Base64;
 import java.util.HexFormat;
 
 public class UpdateSign {
-    static final String PREFIX = "AbsentMotion update v1\n";
+    static final String PREFIX = "AnterMotion update v1\n";
     static final long MAX_FILE_BYTES = 400L << 20;
     static final int MAX_LIST_BYTES = 64 << 10;
     static final java.util.regex.Pattern ENTRY = java.util.regex.Pattern.compile("\"name\": \"([^\"]*)\", \"size\": (\\d+), \"sha256\": \"([0-9a-f]{64})\"");

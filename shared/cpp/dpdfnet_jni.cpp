@@ -4,7 +4,7 @@
 #include "dpdfnet/dpdfnet.h"
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_ai_NoiseReduction_nativeOpenDpdfnet(JNIEnv* env, jobject, jbyteArray param, jbyteArray weights) {
+Java_app_anter_motion_ai_NoiseReduction_nativeOpenDpdfnet(JNIEnv* env, jobject, jbyteArray param, jbyteArray weights) {
     const jsize paramSize = param ? env->GetArrayLength(param) : 0;
     const jsize weightSize = weights ? env->GetArrayLength(weights) : 0;
     if (paramSize <= 0 || weightSize <= 0) return 0;
@@ -17,13 +17,13 @@ Java_app_absentmotion_ai_NoiseReduction_nativeOpenDpdfnet(JNIEnv* env, jobject, 
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_ai_NoiseReduction_nativeForkDpdfnet(JNIEnv*, jobject, jlong handle) {
+Java_app_anter_motion_ai_NoiseReduction_nativeForkDpdfnet(JNIEnv*, jobject, jlong handle) {
     if (!handle) return 0;
     return reinterpret_cast<intptr_t>(reinterpret_cast<dpdfnet::Denoiser*>(static_cast<intptr_t>(handle))->Fork().release());
 }
 
 extern "C" JNIEXPORT jfloatArray JNICALL
-Java_app_absentmotion_ai_NoiseReduction_nativeDpdfnetProcess(JNIEnv* env, jobject, jlong handle, jfloatArray pcm) {
+Java_app_anter_motion_ai_NoiseReduction_nativeDpdfnetProcess(JNIEnv* env, jobject, jlong handle, jfloatArray pcm) {
     if (!handle || !pcm || env->GetArrayLength(pcm) != dpdfnet::kHop) {
         env->ThrowNew(env->FindClass("java/lang/IllegalArgumentException"), "The noise model needs 480 mono samples");
         return nullptr;
@@ -38,6 +38,6 @@ Java_app_absentmotion_ai_NoiseReduction_nativeDpdfnetProcess(JNIEnv* env, jobjec
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_ai_NoiseReduction_nativeCloseDpdfnet(JNIEnv*, jobject, jlong handle) {
+Java_app_anter_motion_ai_NoiseReduction_nativeCloseDpdfnet(JNIEnv*, jobject, jlong handle) {
     delete reinterpret_cast<dpdfnet::Denoiser*>(static_cast<intptr_t>(handle));
 }

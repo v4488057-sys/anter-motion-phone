@@ -7,7 +7,7 @@ index ee87622..f0b8ef7 100644
      fDynamicStateArrayGeometryProcessorTextureSupport = true;
  
 -    fTextureBarrierSupport = true;
-+    // AbsentMotion: copy the destination instead of reading it as an input attachment. On Windows, motion blur's
++    // AnterMotion: copy the destination instead of reading it as an input attachment. On Windows, motion blur's
 +    // Plus blending on F16 layers came out with coloured blocks, and Mesa's Dozen corrupts these reads the same way.
 +    fTextureBarrierSupport = false;
  

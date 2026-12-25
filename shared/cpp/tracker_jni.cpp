@@ -20,7 +20,7 @@ Handle* handleOf(jlong value) { return reinterpret_cast<Handle*>(static_cast<int
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_media_MotionTracker_nativeCreate(JNIEnv* env, jclass, jdoubleArray points, jint patchRadius, jint searchRadius) {
+Java_app_anter_motion_media_MotionTracker_nativeCreate(JNIEnv* env, jclass, jdoubleArray points, jint patchRadius, jint searchRadius) {
     const jsize length = points ? env->GetArrayLength(points) : 0;
     if (length < 2 || length > 8 || length % 2 != 0) {
         throwJava(env, "java/lang/IllegalArgumentException", "The tracker needs one to four points");
@@ -45,7 +45,7 @@ Java_app_absentmotion_media_MotionTracker_nativeCreate(JNIEnv* env, jclass, jdou
 }
 
 extern "C" JNIEXPORT jboolean JNICALL
-Java_app_absentmotion_media_MotionTracker_nativeTrack(JNIEnv* env, jclass, jlong value, jbyteArray luma, jint width, jint height, jdoubleArray out) {
+Java_app_anter_motion_media_MotionTracker_nativeTrack(JNIEnv* env, jclass, jlong value, jbyteArray luma, jint width, jint height, jdoubleArray out) {
     Handle* handle = handleOf(value);
     if (!handle || !luma || !out || width < 1 || height < 1 || width > 16384 || height > 16384 ||
         env->GetArrayLength(luma) < static_cast<int64_t>(width) * height ||
@@ -79,6 +79,6 @@ Java_app_absentmotion_media_MotionTracker_nativeTrack(JNIEnv* env, jclass, jlong
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_media_MotionTracker_nativeRelease(JNIEnv*, jclass, jlong value) {
+Java_app_anter_motion_media_MotionTracker_nativeRelease(JNIEnv*, jclass, jlong value) {
     delete handleOf(value);
 }

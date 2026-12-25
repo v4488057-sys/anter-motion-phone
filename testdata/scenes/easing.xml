@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<scene title="Easing" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff10131c" totalTime="2015" fps="60" am="app.absentmotion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+<scene title="Easing" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff10131c" totalTime="2015" fps="60" am="app.anter.motion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
   <shape id="3001" label="linear" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".circle">
     <transform>
       <location>

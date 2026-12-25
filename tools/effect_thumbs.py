@@ -31,7 +31,7 @@ BASE_FPS, ANIM_FPS, ANIM_BYTES, SLOW_BYTES, PRESET_FRAMES = 12, 30, 400_000, 150
 FREE = {"cc0", "pd"}
 CREDITED = {"cc-by-3.0", "cc-by-4.0"}
 TYPES = {"point": "vec2", "color": "color", "switch": "bool", "text": "string"}
-UA = {"User-Agent": "AbsentMotion-effect-thumbs/1.0"}
+UA = {"User-Agent": "AnterMotion-effect-thumbs/1.0"}
 
 
 def adb(*args):
@@ -268,7 +268,7 @@ class Batch:
         push(self.work / "list.txt", "list.txt")
         adb("logcat", "-c")
         adb("shell", "am", "force-stop", PKG)
-        adb("shell", "am", "start", "-n", f"{PKG}/app.absentmotion.MainActivity", "--es", "batch", f"{APP_PATH}/list.txt")
+        adb("shell", "am", "start", "-n", f"{PKG}/app.anter.motion.MainActivity", "--es", "batch", f"{APP_PATH}/list.txt")
         deadline = time.time() + 60 + 10 * len(self.jobs)
         while "batch done" not in (log := adb("logcat", "-d", "-s", "AMTest")):
             if time.time() > deadline:

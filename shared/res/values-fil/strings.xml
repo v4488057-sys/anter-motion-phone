@@ -88,7 +88,7 @@
     <string name="export_save_gif">I-save ang GIF</string>
     <string name="export_save_image">I-save ang larawan</string>
     <string name="export_saving">Sine-save…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Panatilihing bukas ang AnterMotion at naka-on ang screen hanggang matapos ang pag-export.</string>
+    <string name="keep_anter_open_and_your_screen">Panatilihing bukas ang AnterMotion at naka-on ang screen hanggang matapos ang pag-export.</string>
     <string name="gif">GIF</string>
     <string name="export">I-export</string>
     <string name="also_keep_a_copy_as_a">Magtabi rin ng kopya bilang Template</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Hindi mabuksan ang proyektong ito</string>
     <string name="restore">I-restore</string>
     <string name="discard">Itapon</string>
-    <string name="absentmotion_closed_unexpectedly">Biglang nagsara ang AnterMotion</string>
+    <string name="app_closed_unexpectedly">Biglang nagsara ang AnterMotion</string>
     <string name="restore_this_version">I-restore ang bersyong ito?</string>
     <string name="no_earlier_versions_yet_a_version">Wala pang naunang bersyon. Nagtatabi ng bersyon tuwing binubuksan o isinasara ang proyekto, at tuwing dalawang minuto habang nag-e-edit ka.</string>
     <string name="still_working">Ginagawa pa rin…</string>
@@ -3341,7 +3341,6 @@
     <string name="timing_in">In</string>
     <string name="timing_out">Out</string>
     <string name="timing_change">Pagbabago</string>
-    <string name="update_ios_body">I-download ang bagong .ipa mula sa absentmotion.com at i-install ito sa parehong paraan ng pag-install mo sa isang ito. Mananatili ang iyong mga proyekto.</string>
     <string name="update_open_website">Buksan ang website</string>
     <string name="fx_bumpmap2_name">Bump Map 2</string>
     <string name="fx_bumpmap2_description">Pinapailawan ang layer ng gumagalaw na highlight at pagpili ng anim na surface texture.</string>

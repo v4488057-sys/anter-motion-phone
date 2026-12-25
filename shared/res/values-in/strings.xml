@@ -88,7 +88,7 @@
     <string name="export_save_gif">Simpan GIF</string>
     <string name="export_save_image">Simpan gambar</string>
     <string name="export_saving">Menyimpan…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Biarkan AnterMotion tetap terbuka dan layar tetap menyala hingga ekspor selesai.</string>
+    <string name="keep_anter_open_and_your_screen">Biarkan AnterMotion tetap terbuka dan layar tetap menyala hingga ekspor selesai.</string>
     <string name="gif">GIF</string>
     <string name="export">Ekspor</string>
     <string name="also_keep_a_copy_as_a">Simpan juga salinannya sebagai Template</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Tidak dapat membuka proyek ini</string>
     <string name="restore">Pulihkan</string>
     <string name="discard">Buang</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion tertutup secara tak terduga</string>
+    <string name="app_closed_unexpectedly">AnterMotion tertutup secara tak terduga</string>
     <string name="restore_this_version">Pulihkan versi ini?</string>
     <string name="no_earlier_versions_yet_a_version">Belum ada versi sebelumnya. Versi disimpan setiap kali proyek dibuka atau ditutup, dan setiap dua menit saat Anda mengedit.</string>
     <string name="still_working">Masih memproses…</string>
@@ -3297,7 +3297,6 @@
     <string name="timing_in">In</string>
     <string name="timing_out">Out</string>
     <string name="timing_change">Selisih</string>
-    <string name="update_ios_body">Unduh .ipa baru dari absentmotion.com dan pasang dengan cara yang sama seperti saat kamu memasang yang ini. Proyekmu tetap ada.</string>
     <string name="update_open_website">Buka situs web</string>
     <string name="fx_bumpmap2_name">Peta Bump 2</string>
     <string name="fx_bumpmap2_description">Menerangi layer dengan sorotan yang bisa dipindahkan dan pilihan enam tekstur permukaan.</string>

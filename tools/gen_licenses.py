@@ -5,12 +5,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "shared/assets/licenses.txt"
 
-TITLE = "AbsentMotion: licences and notices"
+TITLE = "AnterMotion: licences and notices"
 INTRO = (
-    "AbsentMotion is free and open source, licensed under the Apache License, Version 2.0 (the first part below). "
+    "AnterMotion is free and open source, licensed under the Apache License, Version 2.0 (the first part below). "
     "It includes and uses third-party software and icons under their own licences, which follow. "
     "This page is generated from the files LICENSE, NOTICE, THIRD_PARTY_NOTICES.md and docs/ICON_SOURCES.md of the source code, "
-    "https://github.com/Comett1225/AbsentMotion."
+    "https://github.com/v4488057-sys/anter-motion-phone."
 )
 
 FENCE = re.compile(r"^(`{3,}|~{3,})")

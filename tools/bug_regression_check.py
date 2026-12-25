@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class ToolRegressions(unittest.TestCase):
     def test_font_generator_output_is_publishable_and_checkable(self):
-        catalogue = ROOT / 'shared/kotlin/app/absentmotion/fonts/FontCatalog.kt'
+        catalogue = ROOT / 'shared/kotlin/app/anter/motion/fonts/FontCatalog.kt'
         self.assertIsNone(re.search(r'^\s*(//|/\*|\*)', catalogue.read_text(), re.M))
         result = subprocess.run([sys.executable, str(ROOT / 'tools/gen_fonts.py'), '--check'], capture_output=True, text=True)
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
@@ -150,7 +150,7 @@ class ToolRegressions(unittest.TestCase):
             (repo / '.gitignore').write_text('/tools/publish_forbidden.txt\n/tools/publish_allowed.txt\n__pycache__/\n')
             (repo / 'page.txt').write_text('see https://example.invalid/FixtureWord/app\n')
             env = {k: v for k, v in os.environ.items() if not k.startswith('GIT_')}
-            def git(*args, name='AbsentMotion', mail='noreply@absentmotion.invalid'):
+            def git(*args, name='AnterMotion', mail='noreply@anter-motion.invalid'):
                 subprocess.run(['git', '-C', str(repo), '-c', 'user.name=' + name, '-c', 'user.email=' + mail, '-c', 'commit.gpgsign=false', *args], check=True, capture_output=True, env=env)
             def check():
                 result = subprocess.run(['sh', str(repo / 'tools/publish_check.sh')], capture_output=True, text=True, env=env)
@@ -193,7 +193,7 @@ class ToolRegressions(unittest.TestCase):
             git('commit', '-q', '--allow-empty', '-m', 'third', name='Someone Else', mail='someone@example.invalid')
             code, output = check()
             self.assertNotEqual(0, code, output)
-            self.assertIn('is not signed as AbsentMotion', output)
+            self.assertIn('is not signed as AnterMotion', output)
 
     def test_site_tests_are_required_in_ci_and_optional_elsewhere(self):
         with tempfile.TemporaryDirectory() as folder:

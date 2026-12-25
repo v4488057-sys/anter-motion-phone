@@ -83,7 +83,7 @@ def main():
     newest = max([v for v in versions.values() if v] or [0])
     scope = Counter(r["reason"] for r in rows if r["status"] == "out of scope")
     lines = ["# Modder effects pack: conversion report", "",
-             f"Source files: {len(rows)}. Converted and working: {counts['ok']} ({needs} of them need AbsentMotion versionCode {newest} or later). "
+             f"Source files: {len(rows)}. Converted and working: {counts['ok']} ({needs} of them need AnterMotion versionCode {newest} or later). "
              f"Dropped: {counts['dropped']}. Out of scope: {counts['out of scope']}. Hidden helpers that run inside another effect: {counts['helper']}. "
              f"Excluded: {counts['excluded']}.", "",
              "## Excluded by reason", "", "| Reason | Files |", "| --- | --- |"]

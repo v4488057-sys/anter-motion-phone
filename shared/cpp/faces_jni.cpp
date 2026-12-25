@@ -26,7 +26,7 @@ std::vector<std::uint8_t> bytesOf(JNIEnv* env, jbyteArray array) {
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_media_FaceDetector_nativeCreate(JNIEnv* env, jclass, jbyteArray model) {
+Java_app_anter_motion_media_FaceDetector_nativeCreate(JNIEnv* env, jclass, jbyteArray model) {
     const jsize size = model ? env->GetArrayLength(model) : 0;
     std::vector<std::uint8_t> bytes(static_cast<std::size_t>(size));
     if (size > 0) env->GetByteArrayRegion(model, 0, size, reinterpret_cast<jbyte*>(bytes.data()));
@@ -42,7 +42,7 @@ Java_app_absentmotion_media_FaceDetector_nativeCreate(JNIEnv* env, jclass, jbyte
 }
 
 extern "C" JNIEXPORT jfloatArray JNICALL
-Java_app_absentmotion_media_FaceDetector_nativeDetect(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloat threshold) {
+Java_app_anter_motion_media_FaceDetector_nativeDetect(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloat threshold) {
     faces::Detector* detector = detectorOf(handle);
     if (!detector || !rgb || width < 1 || height < 1 || env->GetArrayLength(rgb) < static_cast<int64_t>(width) * height * 3) {
         throwJava(env, "java/lang/IllegalArgumentException", "Face detection needs width x height RGB pixels");
@@ -71,12 +71,12 @@ Java_app_absentmotion_media_FaceDetector_nativeDetect(JNIEnv* env, jclass, jlong
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_media_FaceDetector_nativeRelease(JNIEnv*, jclass, jlong handle) {
+Java_app_anter_motion_media_FaceDetector_nativeRelease(JNIEnv*, jclass, jlong handle) {
     delete detectorOf(handle);
 }
 
 extern "C" JNIEXPORT jlong JNICALL
-Java_app_absentmotion_media_ObjectTracker_nativeCreate(JNIEnv* env, jclass, jbyteArray backbone, jbyteArray head) {
+Java_app_anter_motion_media_ObjectTracker_nativeCreate(JNIEnv* env, jclass, jbyteArray backbone, jbyteArray head) {
     const std::vector<std::uint8_t> b = bytesOf(env, backbone);
     if (env->ExceptionCheck()) return 0;
     const std::vector<std::uint8_t> h = bytesOf(env, head);
@@ -92,7 +92,7 @@ Java_app_absentmotion_media_ObjectTracker_nativeCreate(JNIEnv* env, jclass, jbyt
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_media_ObjectTracker_nativeStart(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloatArray box) {
+Java_app_anter_motion_media_ObjectTracker_nativeStart(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloatArray box) {
     faces::ObjectTracker* tracker = trackerOf(handle);
     if (!tracker || !rgb || !box || width < 1 || height < 1 || env->GetArrayLength(rgb) < static_cast<int64_t>(width) * height * 3 || env->GetArrayLength(box) < 4) {
         throwJava(env, "java/lang/IllegalArgumentException", "Object tracking needs width x height RGB pixels and a box");
@@ -112,7 +112,7 @@ Java_app_absentmotion_media_ObjectTracker_nativeStart(JNIEnv* env, jclass, jlong
 }
 
 extern "C" JNIEXPORT jfloatArray JNICALL
-Java_app_absentmotion_media_ObjectTracker_nativeTrack(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloat keep) {
+Java_app_anter_motion_media_ObjectTracker_nativeTrack(JNIEnv* env, jclass, jlong handle, jbyteArray rgb, jint width, jint height, jfloat keep) {
     faces::ObjectTracker* tracker = trackerOf(handle);
     if (!tracker || !rgb || width < 1 || height < 1 || env->GetArrayLength(rgb) < static_cast<int64_t>(width) * height * 3) {
         throwJava(env, "java/lang/IllegalArgumentException", "Object tracking needs width x height RGB pixels");
@@ -137,6 +137,6 @@ Java_app_absentmotion_media_ObjectTracker_nativeTrack(JNIEnv* env, jclass, jlong
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_app_absentmotion_media_ObjectTracker_nativeRelease(JNIEnv*, jclass, jlong handle) {
+Java_app_anter_motion_media_ObjectTracker_nativeRelease(JNIEnv*, jclass, jlong handle) {
     delete trackerOf(handle);
 }

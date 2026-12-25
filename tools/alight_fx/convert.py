@@ -1474,7 +1474,7 @@ def convert_file(path, taken, patches=(), library=None, helpers=None, texture_di
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Converts Alight-Motion-format effect XML files (GLSL shaders) into AbsentMotion added-effect JSON files (SkSL). "
+    ap = argparse.ArgumentParser(description="Converts Alight-Motion-format effect XML files (GLSL shaders) into AnterMotion added-effect JSON files (SkSL). "
                                  "Handles several passes with named buffers (also passes that run another effect of the folder, and Gaussian Blur passes), "
                                  "repeated passes, scripts that only switch shader groups on a setting, vertex shaders that only set per-frame values, "
                                  "the composition below the layer, and pictures found in --textures. Effects that were out of scope before these "

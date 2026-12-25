@@ -6,7 +6,7 @@ files=${2:-$root/build/ab/files}
 results=${3:-$root/build/ab}
 export ANDROID_SERIAL=$serial
 adb=(adb -s "$serial")
-pkg=app.absentmotion
+pkg=app.anter.motion
 data=/sdcard/Android/data/$pkg/files
 [ -d "$files" ] || { echo "no file set in $files: make it with tools/ab_files.sh $files <windows media samples>"; exit 1; }
 mkdir -p "$results"

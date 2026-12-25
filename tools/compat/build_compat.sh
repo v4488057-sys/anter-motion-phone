@@ -6,5 +6,5 @@ cd "$(dirname "$0")/../.."
 ./gradlew :app:assembleCompatRelease -q
 version=$(sed -n 's/^versionName=//p' version.properties)
 mkdir -p build/release
-cp "$(ls -t android/build/outputs/apk/compat/release/*.apk | head -1)" "build/release/AbsentMotion-$version-compatible.apk"
-echo "build_compat.sh: $PWD/build/release/AbsentMotion-$version-compatible.apk"
+cp "$(ls -t android/build/outputs/apk/compat/release/*.apk | head -1)" "build/release/AnterMotion-$version-compatible.apk"
+echo "build_compat.sh: $PWD/build/release/AnterMotion-$version-compatible.apk"

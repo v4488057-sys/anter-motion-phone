@@ -36,7 +36,7 @@ path.write_text(re.sub(r"^versionCode=.*$", f"versionCode={code}", text, flags=r
 BUMP
 fi
 version=$(sed -n 's/^versionName=//p' version.properties)
-echo "AbsentMotion $version (versionCode $(sed -n 's/^versionCode=//p' version.properties))"
+echo "AnterMotion $version (versionCode $(sed -n 's/^versionCode=//p' version.properties))"
 
 printf '\n== Quick check before the long builds\n'
 tools/check.sh --quick
@@ -55,7 +55,7 @@ printf '\n== Android: release APKs (the standard build and the Compatible builds
 [ -f third_party/skia/out/android-x64/libskia.a ] || sh tools/build_skia.sh x64
 [ -f third_party/skia/out/android-x64-compat/libskia.a ] || sh tools/build_skia.sh compat-x64
 [ -x build/sksl_check/sksl_check ] || sh tools/sksl_check/build.sh
-out=build/release/AbsentMotion-$version
+out=build/release/AnterMotion-$version
 mkdir -p build/release
 ./gradlew -PamAbi=x86_64 :app:assembleFossRelease :app:assembleCompatRelease -q
 mv android/build/outputs/apk/foss/release/app-foss-release.apk "$out-foss-x86_64.apk"

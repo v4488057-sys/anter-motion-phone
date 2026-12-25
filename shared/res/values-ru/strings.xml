@@ -88,7 +88,7 @@
     <string name="export_save_gif">Сохранить GIF</string>
     <string name="export_save_image">Сохранить изображение</string>
     <string name="export_saving">Сохранение…</string>
-    <string name="keep_absentmotion_open_and_your_screen">Держите AnterMotion открытым, а экран включённым, пока экспорт не завершится.</string>
+    <string name="keep_anter_open_and_your_screen">Держите AnterMotion открытым, а экран включённым, пока экспорт не завершится.</string>
     <string name="gif">GIF</string>
     <string name="export">Экспорт</string>
     <string name="also_keep_a_copy_as_a">Также сохранить копию как шаблон</string>
@@ -143,7 +143,7 @@
     <string name="could_not_open_this_project">Не удалось открыть этот проект</string>
     <string name="restore">Восстановить</string>
     <string name="discard">Отклонить</string>
-    <string name="absentmotion_closed_unexpectedly">AnterMotion неожиданно закрылось</string>
+    <string name="app_closed_unexpectedly">AnterMotion неожиданно закрылось</string>
     <string name="restore_this_version">Восстановить эту версию?</string>
     <string name="no_earlier_versions_yet_a_version">Ранних версий пока нет. Версия сохраняется при каждом открытии и закрытии проекта, а также каждые две минуты во время редактирования.</string>
     <string name="still_working">Ещё работаем…</string>
@@ -3429,7 +3429,6 @@
     <string name="timing_in">Вход</string>
     <string name="timing_out">Выход</string>
     <string name="timing_change">Изменение</string>
-    <string name="update_ios_body">Скачайте новый .ipa с absentmotion.com и установите его так же, как вы устанавливали этот. Ваши проекты сохранятся.</string>
     <string name="update_open_website">Открыть сайт</string>
     <string name="fx_bumpmap2_name">Карта рельефа 2</string>
     <string name="fx_bumpmap2_description">Освещает слой подвижным бликом и позволяет выбрать одну из шести текстур поверхности.</string>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<scene title="Media" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff14161f" totalTime="4999" fps="30" am="app.absentmotion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+<scene title="Media" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#ff14161f" totalTime="4999" fps="30" am="app.anter.motion" amplatform="android" retime="freeze" retimeAdaptFPS="false">
   <media uri="testdata/media/test-image.jpg" filename="test-image.jpg" title="test-image.jpg" type="image/jpeg" size="198836" orientation="0" infoUpdated="1760000000000" width="1600" height="1200" />
   <media uri="testdata/media/test-alpha.png" filename="test-alpha.png" title="test-alpha.png" type="image/png" size="8089" orientation="0" infoUpdated="1760000000000" width="800" height="800" />
   <media uri="testdata/media/test-video.mp4" filename="test-video.mp4" title="test-video.mp4" type="video/mp4" size="119175" orientation="0" duration="5000000" fps="30.00" infoUpdated="1760000000000" width="1280" height="720" />
