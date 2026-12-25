@@ -411,6 +411,7 @@ object PreviewCache {
         }
         try {
             val order = previewOrder(next.scene.lastFrame, at, if (built.raw) 30 else 1)
+                .take(framesThatFit(budget, width, height).coerceIn(1, 300))
             var index = 0
             var refused = 0
             while (index < order.size) {

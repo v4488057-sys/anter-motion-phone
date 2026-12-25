@@ -101,6 +101,19 @@ class PreviewDependenciesTest {
         assertEquals(listOf(1, 2, 3), previewOrder(3, 0, 30))
     }
 
+    @Test fun previewOrderCanBeCappedToBoundBackgroundWork() {
+        // previewOrder emits every frame from the playhead outward; capping it bounds
+        // how many frames automatic background preview renders for a long project.
+        val full = previewOrder(9000, 1000)
+        assertEquals(9001, full.size)
+        val capped = full.take(300)
+        assertEquals(300, capped.size)
+        assertTrue(capped.all { it >= 0 && it <= 9000 })
+        // frames near the playhead come first
+        assertTrue(capped.contains(1001) && capped.contains(999))
+        assertFalse(capped.contains(9000))
+    }
+
     @Test fun sparseFramesAreIndependentAndEvictionIsBounded() {
         val store = FrameStore(0, 10)
         assertTrue(store.put(10, ByteArray(4)))

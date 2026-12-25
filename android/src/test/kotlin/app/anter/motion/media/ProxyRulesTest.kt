@@ -118,6 +118,16 @@ class ProxyRulesTest {
         assertTrue(ProxyRules.failures(ProxyRules.FRAMES_DIFFER) >= ProxyRules.MAX_TRIES)
     }
 
+    @Test fun aWithinLimitsVideoIsNotDownscaledUnlessAlwaysForced() {
+        // 1920x1080 is within limits: needed() is false, size() keeps full resolution
+        assertFalse(ProxyRules.needed(1920, 1080, 1_000_000, hdr = false))
+        assertEquals(1920 to 1080, ProxyRules.size(1920, 1080))
+        assertEquals(1920 to 1080, ProxyRules.size(1920, 1080, ProxyRules.SHORT_SIDE))
+        // only `always = true` (force / backward / resized) forces downscale even within limits
+        assertEquals(960 to 540, ProxyRules.size(1920, 1080, ProxyRules.SHORT_SIDE, always = true))
+        assertTrue(ProxyRules.bytes(1920, 1080, 30, 60_000_000, 360, always = true) < ProxyRules.bytes(1920, 1080, 30, 60_000_000))
+    }
+
     @Test fun aVideoWithoutAFrameRateGetsOneFromItsTimestamps() {
         assertEquals(30f, estimatedFps(LongArray(31) { it * 1_000_000L / 30 })!!, 0.01f)
         assertNull(estimatedFps(longArrayOf(0L)))
