@@ -57,6 +57,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           VER=$(grep '^versionName=' version.properties | cut -d= -f2)
           TAG="v$VER"
           APK=$(ls android/build/outputs/apk/foss/release/*.apk | head -1)
